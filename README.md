@@ -2,7 +2,13 @@
 
 Unofficial private OpenSSL 3.5.x RPM package for CentOS 7.
 
-This package installs OpenSSL 3.5.x under `/opt/openssl35`. It does not replace the system OpenSSL libraries provided by CentOS 7.
+This package installs OpenSSL 3.5.x under:
+
+```text
+/opt/openssl35
+```
+
+It is designed to coexist with the system OpenSSL libraries provided by CentOS 7 and does not replace or overwrite the system OpenSSL installation.
 
 ## Disclaimer
 
@@ -12,17 +18,90 @@ This package is not provided, endorsed, reviewed, or supported by the CentOS Pro
 
 Use at your own risk.
 
-CentOS 7 is already EOL. Migration to AlmaLinux 8 or later is strongly recommended. This package is intended only as temporary compatibility support for environments that cannot migrate immediately.
+CentOS 7 is EOL. Migration to AlmaLinux 8 or later is strongly recommended.
+
+This package is intended only as temporary compatibility support for legacy environments that cannot migrate immediately.
 
 ## Purpose
 
 This package is intended for:
 
 * OpenSSL 3.5.x evaluation on CentOS 7
+* post-quantum cryptography testing
 * application-specific OpenSSL testing
-* compatibility testing
+* TLS compatibility testing
 * private OpenSSL evaluation
 * temporary migration support for legacy CentOS 7 environments
+
+It is not intended to replace the CentOS 7 system OpenSSL packages.
+
+## Installation layout
+
+OpenSSL 3.5.x is installed under:
+
+```text
+/opt/openssl35
+```
+
+Important paths include:
+
+```text
+/opt/openssl35/bin/openssl
+/opt/openssl35/include
+/opt/openssl35/lib64/libssl.so.3
+/opt/openssl35/lib64/libcrypto.so.3
+/opt/openssl35/lib64/pkgconfig
+```
+
+The RPM also installs:
+
+```text
+/etc/ld.so.conf.d/openssl35.conf
+```
+
+containing:
+
+```text
+/opt/openssl35/lib64
+```
+
+The dynamic linker cache is updated automatically during package installation and removal.
+
+## Coexistence with CentOS 7 OpenSSL
+
+CentOS 7 normally provides OpenSSL 1.0.2 libraries such as:
+
+```text
+/lib64/libssl.so.1.0.2k
+/lib64/libcrypto.so.1.0.2k
+```
+
+This package provides OpenSSL 3.5 libraries under:
+
+```text
+/opt/openssl35/lib64/libssl.so.3
+/opt/openssl35/lib64/libcrypto.so.3
+```
+
+Because the libraries use different SONAMEs, the CentOS 7 system OpenSSL and OpenSSL 3.5 can coexist on the same system.
+
+Example:
+
+```bash
+ldconfig -p | grep -E 'libssl|libcrypto'
+```
+
+Expected entries include both the system libraries and the private OpenSSL 3.5 libraries.
+
+For example:
+
+```text
+libssl.so.3 => /opt/openssl35/lib64/libssl.so.3
+libcrypto.so.3 => /opt/openssl35/lib64/libcrypto.so.3
+
+libssl.so.1.0.2k => /lib64/libssl.so.1.0.2k
+libcrypto.so.1.0.2k => /lib64/libcrypto.so.1.0.2k
+```
 
 ## License
 
@@ -38,26 +117,45 @@ See the upstream OpenSSL license for details.
 sudo yum install ./openssl35-3.5.*.el7.x86_64.rpm
 ```
 
-Verify:
+Verify the installed OpenSSL version:
 
 ```bash
 /opt/openssl35/bin/openssl version -a
-ldd /opt/openssl35/bin/openssl | grep -E 'ssl|crypto'
+```
+
+Check runtime libraries:
+
+```bash
+ldd /opt/openssl35/bin/openssl
+```
+
+Expected OpenSSL library paths:
+
+```text
+libssl.so.3 => /opt/openssl35/lib64/libssl.so.3
+libcrypto.so.3 => /opt/openssl35/lib64/libcrypto.so.3
+```
+
+The runtime search path can also be inspected with:
+
+```bash
 readelf -d /opt/openssl35/bin/openssl | grep -E 'RPATH|RUNPATH'
 ```
 
-Expected library path:
+The dynamic linker configuration can be checked with:
 
-```text
-/opt/openssl35/lib64/libssl.so.3
-/opt/openssl35/lib64/libcrypto.so.3
+```bash
+cat /etc/ld.so.conf.d/openssl35.conf
+ldconfig -p | grep -E 'libssl|libcrypto'
 ```
 
 ## Build integration
 
-Applications must be explicitly built or configured to use `/opt/openssl35`.
+Installing this RPM does not automatically make applications build against OpenSSL 3.5.
 
-Common build environment:
+Applications must explicitly use `/opt/openssl35` during compilation.
+
+A common build environment is:
 
 ```bash
 export CPPFLAGS="-I/opt/openssl35/include"
@@ -65,7 +163,11 @@ export LDFLAGS="-L/opt/openssl35/lib64 -Wl,-rpath,/opt/openssl35/lib64"
 export PKG_CONFIG_PATH="/opt/openssl35/lib64/pkgconfig"
 ```
 
+This is especially important because both the CentOS 7 system OpenSSL development libraries and OpenSSL 3.5 may exist on the same machine.
+
 ## Nginx example
+
+Example configuration for dynamically linking Nginx against OpenSSL 3.5:
 
 ```bash
 ./configure \
@@ -81,6 +183,13 @@ Verify:
 
 ```bash
 ldd /path/to/nginx | grep -E 'ssl|crypto'
+```
+
+Expected OpenSSL 3.5 libraries:
+
+```text
+/opt/openssl35/lib64/libssl.so.3
+/opt/openssl35/lib64/libcrypto.so.3
 ```
 
 ## Apache httpd / mod_ssl example
@@ -104,9 +213,15 @@ ldd /path/to/mod_ssl.so | grep -E 'ssl|crypto'
 
 For STARTTLS testing with Postfix, rebuild Postfix against `/opt/openssl35`.
 
-The exact build options depend on the Postfix spec file and local packaging policy, but the important point is that the Postfix build must explicitly use the OpenSSL headers and libraries under `/opt/openssl35`.
+The exact build options depend on the Postfix spec file and local packaging policy.
 
-Verify:
+The important point is that the Postfix build must explicitly use the OpenSSL headers and libraries under:
+
+```text
+/opt/openssl35
+```
+
+Verify the resulting binaries:
 
 ```bash
 ldd /usr/sbin/postfix | grep -E 'ssl|crypto'
@@ -115,48 +230,102 @@ ldd /usr/libexec/postfix/smtpd | grep -E 'ssl|crypto'
 
 ## STARTTLS note
 
-For STARTTLS testing, rebuild the component that actually terminates STARTTLS.
+For STARTTLS testing, rebuild the component that actually terminates the TLS connection.
 
 Examples:
 
-* If Postfix handles STARTTLS, rebuild Postfix with `/opt/openssl35`.
-* If Dovecot handles STARTTLS, rebuild Dovecot with `/opt/openssl35`.
-* If Nginx handles HTTPS/TLS, rebuild Nginx with `/opt/openssl35`.
-* If Apache httpd handles HTTPS/TLS, rebuild Apache httpd or mod_ssl with `/opt/openssl35`.
+* If Postfix handles SMTP STARTTLS, rebuild Postfix against `/opt/openssl35`.
+* If Dovecot handles IMAP or POP3 STARTTLS, rebuild Dovecot against `/opt/openssl35`.
+* If Nginx terminates HTTPS/TLS, rebuild Nginx against `/opt/openssl35`.
+* If Apache httpd/mod_ssl terminates HTTPS/TLS, rebuild Apache or mod_ssl against `/opt/openssl35`.
 
-Nginx and Apache are only relevant when they terminate TLS/HTTPS.
+Rebuilding Nginx or Apache does not affect STARTTLS handled by another application.
 
-## RPM dependency note
+## RPM dependency model
 
-This package is intended to be used explicitly as `openssl35`.
+This package is intentionally isolated from the system OpenSSL RPM dependency namespace.
 
-It should not replace or provide generic system OpenSSL capabilities.
+Libraries under `/opt/openssl35` should not be exported as generic RPM Provides such as:
 
-Applications that use this package should explicitly depend on:
+```text
+libssl.so.3()(64bit)
+libcrypto.so.3()(64bit)
+```
+
+This prevents the private OpenSSL package from accidentally satisfying dependencies intended for operating system OpenSSL packages.
+
+The RPM instead provides private package capabilities:
+
+```text
+openssl35-libs
+openssl35-devel
+```
+
+Applications packaged specifically for this OpenSSL build may use:
 
 ```spec
 BuildRequires: openssl35-devel
 Requires: openssl35-libs
 ```
 
-and should be built with `/opt/openssl35` specified.
+and should explicitly build against:
+
+```text
+/opt/openssl35
+```
 
 ## Build environment
 
-This package can be built for CentOS 7 using mock from a newer build host, for example AlmaLinux 8.
+This package can be built for CentOS 7 using Mock from a newer EL build host, such as AlmaLinux 8.
+
+Example:
+
+```bash
+mock -r centos+epel-7-x86_64 \
+  /root/rpmbuild/SRPMS/openssl35-3.5.8-1.el7.src.rpm
+```
 
 Example result:
 
 ```text
 Config: centos+epel-7-x86_64
-Package: openssl35-3.5.7-1.el7.x86_64.rpm
+Package: openssl35-3.5.8-1.el7.x86_64.rpm
 ```
 
 The resulting package is intended for CentOS 7 compatible environments.
+
+## Verification
+
+Verify that the private OpenSSL binary uses the expected libraries:
+
+```bash
+ldd /opt/openssl35/bin/openssl
+```
+
+Verify that both system OpenSSL and OpenSSL 3.5 libraries are registered:
+
+```bash
+ldconfig -p | grep -E 'libssl|libcrypto'
+```
+
+Verify an application built against OpenSSL 3.5:
+
+```bash
+ldd /path/to/application | grep -E 'ssl|crypto'
+```
+
+The expected OpenSSL 3.5 paths are:
+
+```text
+/opt/openssl35/lib64/libssl.so.3
+/opt/openssl35/lib64/libcrypto.so.3
+```
 
 ## Notes
 
 This package is for explicit, application-specific use only.
 
-Do not use it as a drop-in replacement for the system OpenSSL package.
+Do not use it as a drop-in replacement for the CentOS 7 system OpenSSL package.
+
+The system OpenSSL libraries should remain installed and managed by the operating system.
 
