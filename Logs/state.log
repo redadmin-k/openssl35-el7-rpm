@@ -1,22 +1,22 @@
-2026-06-14 21:50:39,550 - Mock Version: 6.7
-2026-06-14 21:50:39,553 - Start(bootstrap): chroot init
-2026-06-14 21:50:39,594 - Start(bootstrap): cleaning package manager metadata
-2026-06-14 21:50:39,594 - Finish(bootstrap): cleaning package manager metadata
-2026-06-14 21:51:48,351 - Finish(bootstrap): chroot init
-2026-06-14 21:51:48,353 - Start: chroot init
-2026-06-14 21:51:48,358 - Start: unpacking root cache
-2026-06-14 21:51:51,652 - Finish: unpacking root cache
-2026-06-14 21:51:51,654 - Start: cleaning package manager metadata
-2026-06-14 21:51:51,656 - Finish: cleaning package manager metadata
-2026-06-14 21:52:04,151 - Start: yum update
-2026-06-14 21:53:32,770 - Finish: yum update
-2026-06-14 22:00:05,452 - Finish: chroot init
-2026-06-14 22:00:05,452 - Start: build phase for openssl35-3.5.7-1.el8.src.rpm
-2026-06-14 22:00:05,452 - Start: build setup for openssl35-3.5.7-1.el8.src.rpm
-2026-06-14 22:03:33,544 - Finish: build setup for openssl35-3.5.7-1.el8.src.rpm
-2026-06-14 22:03:33,544 - Start: rpmbuild openssl35-3.5.7-1.el8.src.rpm
-2026-06-14 22:03:33,545 - Start: Outputting list of installed packages
-2026-06-14 22:03:33,874 - Finish: Outputting list of installed packages
-2026-06-14 22:18:29,272 - Finish: rpmbuild openssl35-3.5.7-1.el8.src.rpm
-2026-06-14 22:18:29,523 - Finish: build phase for openssl35-3.5.7-1.el8.src.rpm
-2026-06-14 22:18:29,525 - Finish: run
+2026-08-31 15:36:46,734 - Mock Version: 6.8
+2026-08-31 15:36:46,737 - Start(bootstrap): chroot init
+2026-08-31 15:36:46,744 - Start(bootstrap): cleaning package manager metadata
+2026-08-31 15:36:46,747 - Finish(bootstrap): cleaning package manager metadata
+2026-08-31 15:37:12,220 - Finish(bootstrap): chroot init
+2026-08-31 15:37:12,223 - Start: chroot init
+2026-08-31 15:37:12,234 - Start: unpacking root cache
+2026-08-31 15:37:23,853 - Finish: unpacking root cache
+2026-08-31 15:37:23,855 - Start: cleaning package manager metadata
+2026-08-31 15:37:31,657 - Finish: cleaning package manager metadata
+2026-08-31 15:37:44,129 - Start: yum update
+2026-08-31 15:39:08,859 - Finish: yum update
+2026-08-31 15:42:15,950 - Finish: chroot init
+2026-08-31 15:42:15,951 - Start: build phase for openssl35-3.5.8-1.el8.src.rpm
+2026-08-31 15:42:15,952 - Start: build setup for openssl35-3.5.8-1.el8.src.rpm
+2026-08-31 15:49:23,112 - Finish: build setup for openssl35-3.5.8-1.el8.src.rpm
+2026-08-31 15:49:23,114 - Start: rpmbuild openssl35-3.5.8-1.el8.src.rpm
+2026-08-31 15:49:23,116 - Start: Outputting list of installed packages
+2026-08-31 15:49:23,465 - Finish: Outputting list of installed packages
+2026-08-31 16:02:46,027 - Finish: rpmbuild openssl35-3.5.8-1.el8.src.rpm
+2026-08-31 16:02:51,696 - Finish: build phase for openssl35-3.5.8-1.el8.src.rpm
+2026-08-31 16:02:51,699 - Finish: run
