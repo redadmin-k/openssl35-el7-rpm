@@ -1,4 +1,4 @@
-INFO buildroot.py:704:  Mock Version: 6.8
+INFO buildroot.py:704:  Mock Version: 6.9
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64/root
 DEBUG file_util.py:20:  created dir: /var/lib/mock/centos+epel-7-x86_64/root
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64-bootstrap
@@ -31,7 +31,7 @@ DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x8
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64-bootstrap/root/dev/shm
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64-bootstrap/root/dev/mapper
 DEBUG file_util.py:20:  created dir: /var/lib/mock/centos+epel-7-x86_64-bootstrap/root/dev/mapper
-DEBUG buildroot.py:904:  kernel version == 4.18.0-553.169.1.el8_10.x86_64
+DEBUG buildroot.py:904:  kernel version == 4.18.0-553.190.1.el8_10.x86_64
 DEBUG file_util.py:29:  touching file: /var/lib/mock/centos+epel-7-x86_64-bootstrap/root/etc/fstab
 DEBUG file_util.py:29:  touching file: /var/lib/mock/centos+epel-7-x86_64-bootstrap/root/etc/yum/yum.conf
 DEBUG file_util.py:29:  touching file: /var/lib/mock/centos+epel-7-x86_64-bootstrap/root/etc/dnf/dnf.conf
@@ -141,14 +141,14 @@ DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/free', '--human'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:537:                total        used        free      shared  buff/cache   available
-DEBUG util.py:537:  Mem:          3.6Gi       759Mi       682Mi        20Mi       2.2Gi       2.5Gi
-DEBUG util.py:537:  Swap:         4.0Gi        65Mi       3.9Gi
+DEBUG util.py:537:  Mem:          3.6Gi       610Mi       154Mi        13Mi       2.8Gi       2.7Gi
+DEBUG util.py:537:  Swap:         4.0Gi        44Mi       3.9Gi
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/df', '-H', '-T', '/var/lib/mock/centos+epel-7-x86_64/root', '/var/cache/mock'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:537:  Filesystem     Type  Size  Used Avail Use% Mounted on
-DEBUG util.py:537:  /dev/vda3      xfs    49G   20G   29G  41% /
-DEBUG util.py:537:  /dev/vda3      xfs    49G   20G   29G  41% /
+DEBUG util.py:537:  /dev/vda3      xfs    49G   25G   24G  52% /
+DEBUG util.py:537:  /dev/vda3      xfs    49G   25G   24G  52% /
 DEBUG util.py:688:  Child return code was: 0
 DEBUG buildroot.py:760:  create skeleton dirs
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64/root/var/lib/rpm
@@ -173,7 +173,7 @@ DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x8
 DEBUG file_util.py:20:  created dir: /var/lib/mock/centos+epel-7-x86_64/root/dev/shm
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64/root/dev/mapper
 DEBUG file_util.py:20:  created dir: /var/lib/mock/centos+epel-7-x86_64/root/dev/mapper
-DEBUG buildroot.py:904:  kernel version == 4.18.0-553.169.1.el8_10.x86_64
+DEBUG buildroot.py:904:  kernel version == 4.18.0-553.190.1.el8_10.x86_64
 DEBUG file_util.py:29:  touching file: /var/lib/mock/centos+epel-7-x86_64/root/etc/fstab
 DEBUG file_util.py:29:  touching file: /var/lib/mock/centos+epel-7-x86_64/root/etc/yum/yum.conf
 DEBUG file_util.py:29:  touching file: /var/lib/mock/centos+epel-7-x86_64/root/etc/dnf/dnf.conf
@@ -213,7 +213,7 @@ DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:29:  touching file: /var/lib/mock/centos+epel-7-x86_64/root/etc/resolv.conf
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args None
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '44eaa62b16c64d29bda00856f21f8082', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/sh', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=LANG=C.UTF-8', 'rpm', '-q', 'rpm', 'rpm-sequoia', 'python3-dnf', 'python3-dnf-plugins-core', 'yum', 'yum-utils', 'dnf5', 'dnf5-plugins'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '1e92bb526aea429cae474afa2f3d13ed', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/sh', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=LANG=C.UTF-8', 'rpm', '-q', 'rpm', 'rpm-sequoia', 'python3-dnf', 'python3-dnf-plugins-core', 'yum', 'yum-utils', 'dnf5', 'dnf5-plugins'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  rpm-4.11.3-45.el7.x86_64
 DEBUG util.py:537:  package rpm-sequoia is not installed
 DEBUG util.py:537:  package python3-dnf is not installed
@@ -244,7 +244,7 @@ DEBUG buildroot.py:728:  nuke_rpm_db: removing /var/lib/mock/centos+epel-7-x86_6
 DEBUG buildroot.py:728:  nuke_rpm_db: removing /var/lib/mock/centos+epel-7-x86_64-bootstrap/root/var/lib/rpm/__db.003
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '6410c12b3e3f402b9db71fced6125f2f', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'f57026805b6347f29cdc1f45ef8e0342', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-352c64e5-52ae6884
 DEBUG util.py:537:  centos-release-7-9.2009.2.el7.centos.x86_64
 DEBUG util.py:537:  filesystem-3.2-25.el7.x86_64
@@ -465,7 +465,7 @@ DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-t', 'devpts', '-o', 'gid=5,mode=0620,ptmxmode=0666,newinstance', 'devpts', '/var/lib/mock/centos+epel-7-x86_64/root/dev/pts'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
-DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'bind', '/tmp/mock-selinux-plugin.nrk_dn97', '/var/lib/mock/centos+epel-7-x86_64/root/proc/filesystems'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
+DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'bind', '/tmp/mock-selinux-plugin.239ugp35', '/var/lib/mock/centos+epel-7-x86_64/root/proc/filesystems'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64/root/sys/fs/selinux
 DEBUG util.py:717:  child environment: None
@@ -486,15 +486,16 @@ DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x8
 DEBUG package_manager.py:296:  ['/usr/bin/yum', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '-y', '--releasever', '7', 'update']
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'e7c029b2ac2e42be8341e7e4fedebcf8', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/yum', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '-y', '--releasever', '7', 'update', '--setopt=tsflags=nocontexts'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'f9683938d9f847b4af8925428c2b393e', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/yum', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '-y', '--releasever', '7', 'update', '--setopt=tsflags=nocontexts'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:535:  Failed to set locale, defaulting to C
-DEBUG util.py:537:  base                                                     | 3.6 kB     00:00     
-DEBUG util.py:537:  centos-sclo-rh                                           | 3.0 kB     00:00     
-DEBUG util.py:537:  centos-sclo-sclo                                         | 3.0 kB     00:00     
-DEBUG util.py:537:  epel                                                     | 4.3 kB     00:00     
-DEBUG util.py:537:  extras                                                   | 2.9 kB     00:00     
-DEBUG util.py:537:  mock-localrepo                                           | 3.0 kB     00:00     
-DEBUG util.py:537:  updates                                                  | 2.9 kB     00:00     
+DEBUG util.py:537:  base                                                                                                                                                                  | 3.6 kB  00:00:00     
+DEBUG util.py:537:  centos-sclo-rh                                                                                                                                                        | 3.0 kB  00:00:00     
+DEBUG util.py:537:  centos-sclo-sclo                                                                                                                                                      | 3.0 kB  00:00:00     
+DEBUG util.py:537:  epel                                                                                                                                                                  | 4.3 kB  00:00:00     
+DEBUG util.py:537:  extras                                                                                                                                                                | 2.9 kB  00:00:00     
+DEBUG util.py:537:  mock-localrepo                                                                                                                                                        | 3.0 kB  00:00:00     
+DEBUG util.py:537:  updates                                                                                                                                                               | 2.9 kB  00:00:00     
+DEBUG util.py:537:  mock-localrepo/primary_db                                                                                                                                             |  13 kB  00:00:00     
 DEBUG util.py:537:  No packages marked for update
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:200:  kill orphans in chroot /var/lib/mock/centos+epel-7-x86_64/root
@@ -542,7 +543,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '03c9cfe6c053442bb3dfb11aabac4347', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '6e0d35f5856c4512a7ab08ad86f492ab', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-352c64e5-52ae6884
 DEBUG util.py:537:  centos-release-7-9.2009.2.el7.centos.x86_64
 DEBUG util.py:537:  filesystem-3.2-25.el7.x86_64
@@ -772,9 +773,9 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'bind', '/root
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '22c4b7aefff04320a987e00d1f261f12', '-D', '/var/lib/mock/centos+epel-7-x86_64/root', '-a', '-u', 'mockbuild', '--capability=cap_ipc_lock', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-Uvh', '--nodeps', '/builddir/build/originals/openssl35-3.5.9-1.el8.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '1490bfb62e154a98979d5bfac1a2a4f5', '-D', '/var/lib/mock/centos+epel-7-x86_64/root', '-a', '-u', 'mockbuild', '--capability=cap_ipc_lock', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-Uvh', '--nodeps', '/builddir/build/originals/openssl35-3.5.10-1.el8.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  Updating / installing...
-DEBUG util.py:537:  openssl35-3.5.9-1.el8                 ########################################
+DEBUG util.py:537:  openssl35-3.5.10-1.el8                ########################################
 DEBUG util.py:688:  Child return code was: 0
 DEBUG buildroot.py:723:  removing 3 rpm db files
 DEBUG buildroot.py:728:  nuke_rpm_db: removing /var/lib/mock/centos+epel-7-x86_64/root/var/lib/rpm/__db.001
@@ -782,8 +783,8 @@ DEBUG buildroot.py:728:  nuke_rpm_db: removing /var/lib/mock/centos+epel-7-x86_6
 DEBUG buildroot.py:728:  nuke_rpm_db: removing /var/lib/mock/centos+epel-7-x86_64/root/var/lib/rpm/__db.003
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '0a552bd4cc6e4350b40b00c423d26354', '-D', '/var/lib/mock/centos+epel-7-x86_64/root', '-a', '-u', 'mockbuild', '--capability=cap_ipc_lock', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qpl', '/builddir/build/originals/openssl35-3.5.9-1.el8.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
-DEBUG util.py:537:  openssl-3.5.9.tar.gz
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '692de19fe2d1472f838e00df0422c0a3', '-D', '/var/lib/mock/centos+epel-7-x86_64/root', '-a', '-u', 'mockbuild', '--capability=cap_ipc_lock', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qpl', '/builddir/build/originals/openssl35-3.5.10-1.el8.src.rpm'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:537:  openssl-3.5.10.tar.gz
 DEBUG util.py:537:  openssl35.spec
 DEBUG util.py:688:  Child return code was: 0
 DEBUG buildroot.py:723:  removing 3 rpm db files
@@ -803,7 +804,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'feda929fb8974dd380fa0a556b9e5af1', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '8727c1612ddc4d86b3411218fa1bdb26', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-352c64e5-52ae6884
 DEBUG util.py:537:  centos-release-7-9.2009.2.el7.centos.x86_64
 DEBUG util.py:537:  filesystem-3.2-25.el7.x86_64
@@ -995,7 +996,7 @@ DEBUG util.py:636:  Executing command: ['/bin/umount', '-n', '-l', '/var/lib/moc
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'd119ed20f44949c2a22338790508d204', '-D', '/var/lib/mock/centos+epel-7-x86_64/root', '-a', '--capability=cap_ipc_lock', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/sh', '-c', 'rpmbuild --help'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'c46855c49f8a416e87e13328801316ad', '-D', '/var/lib/mock/centos+epel-7-x86_64/root', '-a', '--capability=cap_ipc_lock', '--bind=/dev/mapper/control', '--bind=/dev/fuse', '--bind=/dev/loop-control', '--bind=/dev/loop0', '--bind=/dev/loop1', '--bind=/dev/loop2', '--bind=/dev/loop3', '--bind=/dev/loop4', '--bind=/dev/loop5', '--bind=/dev/loop6', '--bind=/dev/loop7', '--bind=/dev/loop8', '--bind=/dev/loop9', '--bind=/dev/loop10', '--bind=/dev/loop11', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/sh', '-c', 'rpmbuild --help'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  Usage: rpmbuild [OPTION...]
 DEBUG util.py:537:  Build options with [ <specfile> | <tarball> | <source package> ]:
 DEBUG util.py:537:    -bp                           build through %prep (unpack sources and apply
@@ -1092,7 +1093,7 @@ DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-t', 'devpts', '-o', 'gid=5,mode=0620,ptmxmode=0666,newinstance', 'devpts', '/var/lib/mock/centos+epel-7-x86_64/root/dev/pts'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
-DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'bind', '/tmp/mock-selinux-plugin.nrk_dn97', '/var/lib/mock/centos+epel-7-x86_64/root/proc/filesystems'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
+DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'bind', '/tmp/mock-selinux-plugin.239ugp35', '/var/lib/mock/centos+epel-7-x86_64/root/proc/filesystems'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64/root/sys/fs/selinux
 DEBUG util.py:717:  child environment: None
@@ -1110,19 +1111,19 @@ DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,private,rbind', '--target', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64/root/installation-homedir
-DEBUG package_manager.py:296:  ['/usr/bin/yum-builddep', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '--releasever', '7', '/var/lib/mock/centos+epel-7-x86_64/root//builddir/build/SRPMS/openssl35-3.5.9-1.el7.src.rpm']
+DEBUG package_manager.py:296:  ['/usr/bin/yum-builddep', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '--releasever', '7', '/var/lib/mock/centos+epel-7-x86_64/root//builddir/build/SRPMS/openssl35-3.5.10-1.el7.src.rpm']
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '1af71110475b498ea61a42656ebca576', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/yum-builddep', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '--releasever', '7', '/var/lib/mock/centos+epel-7-x86_64/root//builddir/build/SRPMS/openssl35-3.5.9-1.el7.src.rpm', '--setopt=tsflags=nocontexts'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '8b2e8b3d8c4249c4b0723e9099c3760e', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/yum-builddep', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '--releasever', '7', '/var/lib/mock/centos+epel-7-x86_64/root//builddir/build/SRPMS/openssl35-3.5.10-1.el7.src.rpm', '--setopt=tsflags=nocontexts'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:535:  Failed to set locale, defaulting to C
-DEBUG util.py:537:  base                                                     | 3.6 kB     00:00     
-DEBUG util.py:537:  centos-sclo-rh                                           | 3.0 kB     00:00     
-DEBUG util.py:537:  centos-sclo-sclo                                         | 3.0 kB     00:00     
-DEBUG util.py:537:  epel                                                     | 4.3 kB     00:00     
-DEBUG util.py:537:  extras                                                   | 2.9 kB     00:00     
-DEBUG util.py:537:  mock-localrepo                                           | 3.0 kB     00:00     
-DEBUG util.py:537:  updates                                                  | 2.9 kB     00:00     
-DEBUG util.py:537:  Getting requirements for openssl35-3.5.9-1.el7.src
+DEBUG util.py:537:  base                                                                                                                                                                  | 3.6 kB  00:00:00     
+DEBUG util.py:537:  centos-sclo-rh                                                                                                                                                        | 3.0 kB  00:00:00     
+DEBUG util.py:537:  centos-sclo-sclo                                                                                                                                                      | 3.0 kB  00:00:00     
+DEBUG util.py:537:  epel                                                                                                                                                                  | 4.3 kB  00:00:00     
+DEBUG util.py:537:  extras                                                                                                                                                                | 2.9 kB  00:00:00     
+DEBUG util.py:537:  mock-localrepo                                                                                                                                                        | 3.0 kB  00:00:00     
+DEBUG util.py:537:  updates                                                                                                                                                               | 2.9 kB  00:00:00     
+DEBUG util.py:537:  Getting requirements for openssl35-3.5.10-1.el7.src
 DEBUG util.py:537:   --> Already installed : gcc-4.8.5-44.el7.x86_64
 DEBUG util.py:537:   --> Already installed : 1:make-3.82-24.el7.x86_64
 DEBUG util.py:537:   --> perl-core-5.16.3-299.el7_9.x86_64
@@ -1286,89 +1287,88 @@ DEBUG util.py:537:  --> Running transaction check
 DEBUG util.py:537:  ---> Package perl-Net-Daemon.noarch 0:0.48-5.el7 will be installed
 DEBUG util.py:537:  --> Finished Dependency Resolution
 DEBUG util.py:537:  Dependencies Resolved
-DEBUG util.py:537:  ================================================================================
-DEBUG util.py:537:   Package                        Arch     Version                Repository
-DEBUG util.py:537:                                                                             Size
-DEBUG util.py:537:  ================================================================================
+DEBUG util.py:537:  =============================================================================================================================================================================================
+DEBUG util.py:537:   Package                                                   Arch                                Version                                            Repository                            Size
+DEBUG util.py:537:  =============================================================================================================================================================================================
 DEBUG util.py:537:  Installing:
-DEBUG util.py:537:   perl-core                      x86_64   5.16.3-299.el7_9       updates    43 k
-DEBUG util.py:537:   zlib-devel                     x86_64   1.2.7-21.el7_9         updates    50 k
+DEBUG util.py:537:   perl-core                                                 x86_64                              5.16.3-299.el7_9                                   updates                               43 k
+DEBUG util.py:537:   zlib-devel                                                x86_64                              1.2.7-21.el7_9                                     updates                               50 k
 DEBUG util.py:537:  Installing for dependencies:
-DEBUG util.py:537:   gdbm-devel                     x86_64   1.10-8.el7             base       47 k
-DEBUG util.py:537:   libdb-devel                    x86_64   5.3.21-25.el7          base       39 k
-DEBUG util.py:537:   perl-Archive-Extract           noarch   1:0.68-3.el7           base       28 k
-DEBUG util.py:537:   perl-Archive-Tar               noarch   1.92-3.el7             base       73 k
-DEBUG util.py:537:   perl-B-Lint                    noarch   1.17-3.el7             base       20 k
-DEBUG util.py:537:   perl-CGI                       noarch   3.63-4.el7             base      250 k
-DEBUG util.py:537:   perl-CPAN                      noarch   1.9800-299.el7_9       updates   293 k
-DEBUG util.py:537:   perl-CPAN-Meta                 noarch   2.120921-5.el7         base      113 k
-DEBUG util.py:537:   perl-CPAN-Meta-Requirements    noarch   2.122-7.el7            base       24 k
-DEBUG util.py:537:   perl-CPAN-Meta-YAML            noarch   0.008-14.el7           base       24 k
-DEBUG util.py:537:   perl-CPANPLUS                  noarch   0.91.38-4.el7          base      307 k
-DEBUG util.py:537:   perl-CPANPLUS-Dist-Build       noarch   0.70-3.el7             base       28 k
-DEBUG util.py:537:   perl-Compress-Raw-Bzip2        x86_64   2.061-3.el7            base       32 k
-DEBUG util.py:537:   perl-Compress-Raw-Zlib         x86_64   1:2.061-4.el7          base       57 k
-DEBUG util.py:537:   perl-DBD-SQLite                x86_64   1.39-3.el7             base      1.3 M
-DEBUG util.py:537:   perl-DBI                       x86_64   1.627-4.el7            base      802 k
-DEBUG util.py:537:   perl-DBIx-Simple               noarch   1.35-7.el7             base       43 k
-DEBUG util.py:537:   perl-DB_File                   x86_64   1.830-6.el7            base       74 k
-DEBUG util.py:537:   perl-Data-Dumper               x86_64   2.145-3.el7            base       47 k
-DEBUG util.py:537:   perl-Digest                    noarch   1.17-245.el7           base       23 k
-DEBUG util.py:537:   perl-Digest-MD5                x86_64   2.52-3.el7             base       30 k
-DEBUG util.py:537:   perl-Digest-SHA                x86_64   1:5.85-4.el7           base       58 k
-DEBUG util.py:537:   perl-Env                       noarch   1.04-2.el7             base       16 k
-DEBUG util.py:537:   perl-ExtUtils-CBuilder         noarch   1:0.28.2.6-299.el7_9   updates    68 k
-DEBUG util.py:537:   perl-ExtUtils-Embed            noarch   1.30-299.el7_9         updates    51 k
-DEBUG util.py:537:   perl-ExtUtils-Install          noarch   1.58-299.el7_9         updates    75 k
-DEBUG util.py:537:   perl-ExtUtils-MakeMaker        noarch   6.68-3.el7             base      275 k
-DEBUG util.py:537:   perl-ExtUtils-Manifest         noarch   1.61-244.el7           base       31 k
-DEBUG util.py:537:   perl-ExtUtils-ParseXS          noarch   1:3.18-3.el7           base       77 k
-DEBUG util.py:537:   perl-FCGI                      x86_64   1:0.74-8.el7           base       42 k
-DEBUG util.py:537:   perl-File-CheckTree            noarch   4.42-3.el7             base       18 k
-DEBUG util.py:537:   perl-File-Fetch                noarch   0.42-2.el7             base       27 k
-DEBUG util.py:537:   perl-IO-Compress               noarch   2.061-2.el7            base      260 k
-DEBUG util.py:537:   perl-IO-Zlib                   noarch   1:1.10-299.el7_9       updates    52 k
-DEBUG util.py:537:   perl-IPC-Cmd                   noarch   1:0.80-4.el7           base       34 k
-DEBUG util.py:537:   perl-JSON-PP                   noarch   2.27202-2.el7          base       55 k
-DEBUG util.py:537:   perl-Locale-Codes              noarch   3.26-2.el7             base      314 k
-DEBUG util.py:537:   perl-Locale-Maketext           noarch   1.23-3.el7             base       93 k
-DEBUG util.py:537:   perl-Locale-Maketext-Simple    noarch   1:0.21-299.el7_9       updates    51 k
-DEBUG util.py:537:   perl-Log-Message               noarch   1:0.08-3.el7           base       29 k
-DEBUG util.py:537:   perl-Log-Message-Simple        noarch   0.10-2.el7             base       11 k
-DEBUG util.py:537:   perl-Module-Build              noarch   2:0.40.05-2.el7        base      281 k
-DEBUG util.py:537:   perl-Module-CoreList           noarch   1:2.76.02-299.el7_9    updates    86 k
-DEBUG util.py:537:   perl-Module-Load               noarch   1:0.24-3.el7           base       11 k
-DEBUG util.py:537:   perl-Module-Load-Conditional   noarch   0.54-3.el7             base       18 k
-DEBUG util.py:537:   perl-Module-Loaded             noarch   1:0.08-299.el7_9       updates    47 k
-DEBUG util.py:537:   perl-Module-Metadata           noarch   1.000018-2.el7         base       26 k
-DEBUG util.py:537:   perl-Module-Pluggable          noarch   1:4.8-3.el7            base       29 k
-DEBUG util.py:537:   perl-Net-Daemon                noarch   0.48-5.el7             base       51 k
-DEBUG util.py:537:   perl-Object-Accessor           noarch   1:0.42-299.el7_9       updates    56 k
-DEBUG util.py:537:   perl-Package-Constants         noarch   1:0.02-299.el7_9       updates    46 k
-DEBUG util.py:537:   perl-Params-Check              noarch   1:0.38-2.el7           base       18 k
-DEBUG util.py:537:   perl-Parse-CPAN-Meta           noarch   1:1.4404-5.el7         base       14 k
-DEBUG util.py:537:   perl-Perl-OSType               noarch   1.003-3.el7            base       20 k
-DEBUG util.py:537:   perl-PlRPC                     noarch   0.2020-14.el7          base       36 k
-DEBUG util.py:537:   perl-Pod-Checker               noarch   1.60-2.el7             base       28 k
-DEBUG util.py:537:   perl-Pod-LaTeX                 noarch   0.61-2.el7             base       35 k
-DEBUG util.py:537:   perl-Pod-Parser                noarch   1.61-2.el7             base      107 k
-DEBUG util.py:537:   perl-Sys-Syslog                x86_64   0.33-3.el7             base       42 k
-DEBUG util.py:537:   perl-Term-UI                   noarch   0.36-2.el7             base       22 k
-DEBUG util.py:537:   perl-Test-Harness              noarch   3.28-3.el7             base      302 k
-DEBUG util.py:537:   perl-Test-Simple               noarch   0.98-243.el7           base      170 k
-DEBUG util.py:537:   perl-Text-Soundex              x86_64   3.04-4.el7             base       19 k
-DEBUG util.py:537:   perl-Text-Unidecode            noarch   0.04-20.el7            base      114 k
-DEBUG util.py:537:   perl-Time-Piece                x86_64   1.20.1-299.el7_9       updates    70 k
-DEBUG util.py:537:   perl-Version-Requirements      noarch   0.101022-244.el7       base       21 k
-DEBUG util.py:537:   perl-autodie                   noarch   2.16-2.el7             base       77 k
-DEBUG util.py:537:   perl-devel                     x86_64   4:5.16.3-299.el7_9     updates   454 k
-DEBUG util.py:537:   perl-local-lib                 noarch   1.008010-4.el7         base       64 k
-DEBUG util.py:537:   perl-version                   x86_64   3:0.99.07-6.el7        base       84 k
-DEBUG util.py:537:   pyparsing                      noarch   1.5.6-9.el7            base       94 k
-DEBUG util.py:537:   python                         x86_64   2.7.5-94.el7_9         updates    97 k
-DEBUG util.py:537:   systemtap-sdt-devel            x86_64   4.0-13.el7             base       76 k
+DEBUG util.py:537:   gdbm-devel                                                x86_64                              1.10-8.el7                                         base                                  47 k
+DEBUG util.py:537:   libdb-devel                                               x86_64                              5.3.21-25.el7                                      base                                  39 k
+DEBUG util.py:537:   perl-Archive-Extract                                      noarch                              1:0.68-3.el7                                       base                                  28 k
+DEBUG util.py:537:   perl-Archive-Tar                                          noarch                              1.92-3.el7                                         base                                  73 k
+DEBUG util.py:537:   perl-B-Lint                                               noarch                              1.17-3.el7                                         base                                  20 k
+DEBUG util.py:537:   perl-CGI                                                  noarch                              3.63-4.el7                                         base                                 250 k
+DEBUG util.py:537:   perl-CPAN                                                 noarch                              1.9800-299.el7_9                                   updates                              293 k
+DEBUG util.py:537:   perl-CPAN-Meta                                            noarch                              2.120921-5.el7                                     base                                 113 k
+DEBUG util.py:537:   perl-CPAN-Meta-Requirements                               noarch                              2.122-7.el7                                        base                                  24 k
+DEBUG util.py:537:   perl-CPAN-Meta-YAML                                       noarch                              0.008-14.el7                                       base                                  24 k
+DEBUG util.py:537:   perl-CPANPLUS                                             noarch                              0.91.38-4.el7                                      base                                 307 k
+DEBUG util.py:537:   perl-CPANPLUS-Dist-Build                                  noarch                              0.70-3.el7                                         base                                  28 k
+DEBUG util.py:537:   perl-Compress-Raw-Bzip2                                   x86_64                              2.061-3.el7                                        base                                  32 k
+DEBUG util.py:537:   perl-Compress-Raw-Zlib                                    x86_64                              1:2.061-4.el7                                      base                                  57 k
+DEBUG util.py:537:   perl-DBD-SQLite                                           x86_64                              1.39-3.el7                                         base                                 1.3 M
+DEBUG util.py:537:   perl-DBI                                                  x86_64                              1.627-4.el7                                        base                                 802 k
+DEBUG util.py:537:   perl-DBIx-Simple                                          noarch                              1.35-7.el7                                         base                                  43 k
+DEBUG util.py:537:   perl-DB_File                                              x86_64                              1.830-6.el7                                        base                                  74 k
+DEBUG util.py:537:   perl-Data-Dumper                                          x86_64                              2.145-3.el7                                        base                                  47 k
+DEBUG util.py:537:   perl-Digest                                               noarch                              1.17-245.el7                                       base                                  23 k
+DEBUG util.py:537:   perl-Digest-MD5                                           x86_64                              2.52-3.el7                                         base                                  30 k
+DEBUG util.py:537:   perl-Digest-SHA                                           x86_64                              1:5.85-4.el7                                       base                                  58 k
+DEBUG util.py:537:   perl-Env                                                  noarch                              1.04-2.el7                                         base                                  16 k
+DEBUG util.py:537:   perl-ExtUtils-CBuilder                                    noarch                              1:0.28.2.6-299.el7_9                               updates                               68 k
+DEBUG util.py:537:   perl-ExtUtils-Embed                                       noarch                              1.30-299.el7_9                                     updates                               51 k
+DEBUG util.py:537:   perl-ExtUtils-Install                                     noarch                              1.58-299.el7_9                                     updates                               75 k
+DEBUG util.py:537:   perl-ExtUtils-MakeMaker                                   noarch                              6.68-3.el7                                         base                                 275 k
+DEBUG util.py:537:   perl-ExtUtils-Manifest                                    noarch                              1.61-244.el7                                       base                                  31 k
+DEBUG util.py:537:   perl-ExtUtils-ParseXS                                     noarch                              1:3.18-3.el7                                       base                                  77 k
+DEBUG util.py:537:   perl-FCGI                                                 x86_64                              1:0.74-8.el7                                       base                                  42 k
+DEBUG util.py:537:   perl-File-CheckTree                                       noarch                              4.42-3.el7                                         base                                  18 k
+DEBUG util.py:537:   perl-File-Fetch                                           noarch                              0.42-2.el7                                         base                                  27 k
+DEBUG util.py:537:   perl-IO-Compress                                          noarch                              2.061-2.el7                                        base                                 260 k
+DEBUG util.py:537:   perl-IO-Zlib                                              noarch                              1:1.10-299.el7_9                                   updates                               52 k
+DEBUG util.py:537:   perl-IPC-Cmd                                              noarch                              1:0.80-4.el7                                       base                                  34 k
+DEBUG util.py:537:   perl-JSON-PP                                              noarch                              2.27202-2.el7                                      base                                  55 k
+DEBUG util.py:537:   perl-Locale-Codes                                         noarch                              3.26-2.el7                                         base                                 314 k
+DEBUG util.py:537:   perl-Locale-Maketext                                      noarch                              1.23-3.el7                                         base                                  93 k
+DEBUG util.py:537:   perl-Locale-Maketext-Simple                               noarch                              1:0.21-299.el7_9                                   updates                               51 k
+DEBUG util.py:537:   perl-Log-Message                                          noarch                              1:0.08-3.el7                                       base                                  29 k
+DEBUG util.py:537:   perl-Log-Message-Simple                                   noarch                              0.10-2.el7                                         base                                  11 k
+DEBUG util.py:537:   perl-Module-Build                                         noarch                              2:0.40.05-2.el7                                    base                                 281 k
+DEBUG util.py:537:   perl-Module-CoreList                                      noarch                              1:2.76.02-299.el7_9                                updates                               86 k
+DEBUG util.py:537:   perl-Module-Load                                          noarch                              1:0.24-3.el7                                       base                                  11 k
+DEBUG util.py:537:   perl-Module-Load-Conditional                              noarch                              0.54-3.el7                                         base                                  18 k
+DEBUG util.py:537:   perl-Module-Loaded                                        noarch                              1:0.08-299.el7_9                                   updates                               47 k
+DEBUG util.py:537:   perl-Module-Metadata                                      noarch                              1.000018-2.el7                                     base                                  26 k
+DEBUG util.py:537:   perl-Module-Pluggable                                     noarch                              1:4.8-3.el7                                        base                                  29 k
+DEBUG util.py:537:   perl-Net-Daemon                                           noarch                              0.48-5.el7                                         base                                  51 k
+DEBUG util.py:537:   perl-Object-Accessor                                      noarch                              1:0.42-299.el7_9                                   updates                               56 k
+DEBUG util.py:537:   perl-Package-Constants                                    noarch                              1:0.02-299.el7_9                                   updates                               46 k
+DEBUG util.py:537:   perl-Params-Check                                         noarch                              1:0.38-2.el7                                       base                                  18 k
+DEBUG util.py:537:   perl-Parse-CPAN-Meta                                      noarch                              1:1.4404-5.el7                                     base                                  14 k
+DEBUG util.py:537:   perl-Perl-OSType                                          noarch                              1.003-3.el7                                        base                                  20 k
+DEBUG util.py:537:   perl-PlRPC                                                noarch                              0.2020-14.el7                                      base                                  36 k
+DEBUG util.py:537:   perl-Pod-Checker                                          noarch                              1.60-2.el7                                         base                                  28 k
+DEBUG util.py:537:   perl-Pod-LaTeX                                            noarch                              0.61-2.el7                                         base                                  35 k
+DEBUG util.py:537:   perl-Pod-Parser                                           noarch                              1.61-2.el7                                         base                                 107 k
+DEBUG util.py:537:   perl-Sys-Syslog                                           x86_64                              0.33-3.el7                                         base                                  42 k
+DEBUG util.py:537:   perl-Term-UI                                              noarch                              0.36-2.el7                                         base                                  22 k
+DEBUG util.py:537:   perl-Test-Harness                                         noarch                              3.28-3.el7                                         base                                 302 k
+DEBUG util.py:537:   perl-Test-Simple                                          noarch                              0.98-243.el7                                       base                                 170 k
+DEBUG util.py:537:   perl-Text-Soundex                                         x86_64                              3.04-4.el7                                         base                                  19 k
+DEBUG util.py:537:   perl-Text-Unidecode                                       noarch                              0.04-20.el7                                        base                                 114 k
+DEBUG util.py:537:   perl-Time-Piece                                           x86_64                              1.20.1-299.el7_9                                   updates                               70 k
+DEBUG util.py:537:   perl-Version-Requirements                                 noarch                              0.101022-244.el7                                   base                                  21 k
+DEBUG util.py:537:   perl-autodie                                              noarch                              2.16-2.el7                                         base                                  77 k
+DEBUG util.py:537:   perl-devel                                                x86_64                              4:5.16.3-299.el7_9                                 updates                              454 k
+DEBUG util.py:537:   perl-local-lib                                            noarch                              1.008010-4.el7                                     base                                  64 k
+DEBUG util.py:537:   perl-version                                              x86_64                              3:0.99.07-6.el7                                    base                                  84 k
+DEBUG util.py:537:   pyparsing                                                 noarch                              1.5.6-9.el7                                        base                                  94 k
+DEBUG util.py:537:   python                                                    x86_64                              2.7.5-94.el7_9                                     updates                               97 k
+DEBUG util.py:537:   systemtap-sdt-devel                                       x86_64                              4.0-13.el7                                         base                                  76 k
 DEBUG util.py:537:  Transaction Summary
-DEBUG util.py:537:  ================================================================================
+DEBUG util.py:537:  =============================================================================================================================================================================================
 DEBUG util.py:537:  Install  2 Packages (+73 Dependent packages)
 DEBUG util.py:537:  Total size: 7.8 M
 DEBUG util.py:537:  Installed size: 22 M
@@ -1377,232 +1377,184 @@ DEBUG util.py:537:  Running transaction check
 DEBUG util.py:537:  Running transaction test
 DEBUG util.py:537:  Transaction test succeeded
 DEBUG util.py:537:  Running transaction
-DEBUG util.py:537:    Installing : perl-Data-Dumper-2.145-3.el7.x86_64                         1/75 
-DEBUG util.py:537:    Installing : 3:perl-version-0.99.07-6.el7.x86_64                         2/75 
-DEBUG util.py:537:    Installing : 1:perl-Module-Load-0.24-3.el7.noarch                        3/75 
-DEBUG util.py:537:    Installing : perl-Test-Harness-3.28-3.el7.noarch                         4/75 
-DEBUG util.py:537:    Installing : 1:perl-Module-CoreList-2.76.02-299.el7_9.noarch             5/75 
-DEBUG util.py:537:    Installing : perl-Module-Metadata-1.000018-2.el7.noarch                  6/75 
-DEBUG util.py:537:    Installing : perl-Digest-1.17-245.el7.noarch                             7/75 
-DEBUG util.py:537:    Installing : 1:perl-Package-Constants-0.02-299.el7_9.noarch              8/75 
-DEBUG util.py:537:    Installing : perl-Perl-OSType-1.003-3.el7.noarch                         9/75 
-DEBUG util.py:537:    Installing : perl-CPAN-Meta-YAML-0.008-14.el7.noarch                    10/75 
-DEBUG util.py:537:    Installing : perl-ExtUtils-Manifest-1.61-244.el7.noarch                 11/75 
-DEBUG util.py:537:    Installing : perl-Pod-Parser-1.61-2.el7.noarch                          12/75 
-DEBUG util.py:537:    Installing : 1:perl-Module-Pluggable-4.8-3.el7.noarch                   13/75 
-DEBUG util.py:537:    Installing : 1:perl-Digest-SHA-5.85-4.el7.x86_64                        14/75 
-DEBUG util.py:537:    Installing : perl-CPAN-Meta-Requirements-2.122-7.el7.noarch             15/75 
-DEBUG util.py:537:    Installing : perl-JSON-PP-2.27202-2.el7.noarch                          16/75 
-DEBUG util.py:537:    Installing : 1:perl-Parse-CPAN-Meta-1.4404-5.el7.noarch                 17/75 
-DEBUG util.py:537:    Installing : perl-CPAN-Meta-2.120921-5.el7.noarch                       18/75 
-DEBUG util.py:537:    Installing : python-2.7.5-94.el7_9.x86_64                               19/75 
-DEBUG util.py:537:    Installing : 1:perl-Module-Loaded-0.08-299.el7_9.noarch                 20/75 
-DEBUG util.py:537:    Installing : 1:perl-Compress-Raw-Zlib-2.061-4.el7.x86_64                21/75 
-DEBUG util.py:537:    Installing : perl-Compress-Raw-Bzip2-2.061-3.el7.x86_64                 22/75 
-DEBUG util.py:537:    Installing : perl-IO-Compress-2.061-2.el7.noarch                        23/75 
-DEBUG util.py:537:    Installing : 1:perl-IO-Zlib-1.10-299.el7_9.noarch                       24/75 
-DEBUG util.py:537:    Installing : perl-Locale-Maketext-1.23-3.el7.noarch                     25/75 
-DEBUG util.py:537:    Installing : 1:perl-Locale-Maketext-Simple-0.21-299.el7_9.noarch        26/75 
-DEBUG util.py:537:    Installing : 1:perl-Params-Check-0.38-2.el7.noarch                      27/75 
-DEBUG util.py:537:    Installing : perl-Module-Load-Conditional-0.54-3.el7.noarch             28/75 
-DEBUG util.py:537:    Installing : 1:perl-Log-Message-0.08-3.el7.noarch                       29/75 
-DEBUG util.py:537:    Installing : 1:perl-Object-Accessor-0.42-299.el7_9.noarch               30/75 
-DEBUG util.py:537:    Installing : perl-Log-Message-Simple-0.10-2.el7.noarch                  31/75 
-DEBUG util.py:537:    Installing : perl-Term-UI-0.36-2.el7.noarch                             32/75 
-DEBUG util.py:537:    Installing : perl-Archive-Tar-1.92-3.el7.noarch                         33/75 
-DEBUG util.py:537:    Installing : pyparsing-1.5.6-9.el7.noarch                               34/75 
-DEBUG util.py:537:    Installing : systemtap-sdt-devel-4.0-13.el7.x86_64                      35/75 
-DEBUG util.py:537:    Installing : perl-B-Lint-1.17-3.el7.noarch                              36/75 
-DEBUG util.py:537:    Installing : perl-Pod-LaTeX-0.61-2.el7.noarch                           37/75 
-DEBUG util.py:537:    Installing : perl-Pod-Checker-1.60-2.el7.noarch                         38/75 
-DEBUG util.py:537:    Installing : perl-Digest-MD5-2.52-3.el7.x86_64                          39/75 
-DEBUG util.py:537:    Installing : perl-Test-Simple-0.98-243.el7.noarch                       40/75 
-DEBUG util.py:537:    Installing : perl-Version-Requirements-0.101022-244.el7.noarch          41/75 
-DEBUG util.py:537:    Installing : perl-local-lib-1.008010-4.el7.noarch                       42/75 
-DEBUG util.py:537:    Installing : perl-Text-Unidecode-0.04-20.el7.noarch                     43/75 
-DEBUG util.py:537:    Installing : perl-Text-Soundex-3.04-4.el7.x86_64                        44/75 
-DEBUG util.py:537:    Installing : perl-DB_File-1.830-6.el7.x86_64                            45/75 
-DEBUG util.py:537:    Installing : perl-File-CheckTree-4.42-3.el7.noarch                      46/75 
-DEBUG util.py:537:    Installing : 1:perl-FCGI-0.74-8.el7.x86_64                              47/75 
-DEBUG util.py:537:    Installing : perl-CGI-3.63-4.el7.noarch                                 48/75 
-DEBUG util.py:537:    Installing : gdbm-devel-1.10-8.el7.x86_64                               49/75 
-DEBUG util.py:537:    Installing : perl-autodie-2.16-2.el7.noarch                             50/75 
-DEBUG util.py:537:    Installing : perl-Time-Piece-1.20.1-299.el7_9.x86_64                    51/75 
-DEBUG util.py:537:    Installing : perl-Sys-Syslog-0.33-3.el7.x86_64                          52/75 
-DEBUG util.py:537:    Installing : perl-Locale-Codes-3.26-2.el7.noarch                        53/75 
-DEBUG util.py:537:    Installing : perl-Net-Daemon-0.48-5.el7.noarch                          54/75 
-DEBUG util.py:537:    Installing : perl-PlRPC-0.2020-14.el7.noarch                            55/75 
-DEBUG util.py:537:    Installing : perl-DBI-1.627-4.el7.x86_64                                56/75 
-DEBUG util.py:537:    Installing : perl-DBD-SQLite-1.39-3.el7.x86_64                          57/75 
-DEBUG util.py:537:    Installing : perl-DBIx-Simple-1.35-7.el7.noarch                         58/75 
-DEBUG util.py:537:    Installing : perl-Env-1.04-2.el7.noarch                                 59/75 
-DEBUG util.py:537:    Installing : libdb-devel-5.3.21-25.el7.x86_64                           60/75 
-DEBUG util.py:537:    Installing : perl-ExtUtils-MakeMaker-6.68-3.el7.noarch                  61/75 
-DEBUG util.py:537:    Installing : perl-ExtUtils-Install-1.58-299.el7_9.noarch                62/75 
-DEBUG util.py:537:    Installing : 1:perl-ExtUtils-ParseXS-3.18-3.el7.noarch                  63/75 
-DEBUG util.py:537:    Installing : 4:perl-devel-5.16.3-299.el7_9.x86_64                       64/75 
-DEBUG util.py:537:    Installing : 1:perl-IPC-Cmd-0.80-4.el7.noarch                           65/75 
-DEBUG util.py:537:    Installing : 1:perl-ExtUtils-CBuilder-0.28.2.6-299.el7_9.noarch         66/75 
-DEBUG util.py:537:    Installing : 2:perl-Module-Build-0.40.05-2.el7.noarch                   67/75 
-DEBUG util.py:537:    Installing : 1:perl-Archive-Extract-0.68-3.el7.noarch                   68/75 
-DEBUG util.py:537:    Installing : perl-File-Fetch-0.42-2.el7.noarch                          69/75 
-DEBUG util.py:537:    Installing : perl-CPANPLUS-0.91.38-4.el7.noarch                         70/75 
-DEBUG util.py:537:    Installing : perl-CPANPLUS-Dist-Build-0.70-3.el7.noarch                 71/75 
-DEBUG util.py:537:    Installing : perl-ExtUtils-Embed-1.30-299.el7_9.noarch                  72/75 
-DEBUG util.py:537:    Installing : perl-CPAN-1.9800-299.el7_9.noarch                          73/75 
-DEBUG util.py:537:    Installing : perl-core-5.16.3-299.el7_9.x86_64                          74/75 
-DEBUG util.py:537:    Installing : zlib-devel-1.2.7-21.el7_9.x86_64                           75/75 
-DEBUG util.py:537:    Verifying  : perl-IO-Compress-2.061-2.el7.noarch                         1/75 
-DEBUG util.py:537:    Verifying  : perl-CPANPLUS-0.91.38-4.el7.noarch                          2/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Params-Check-0.38-2.el7.noarch                       3/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Module-Pluggable-4.8-3.el7.noarch                    4/75 
-DEBUG util.py:537:    Verifying  : libdb-devel-5.3.21-25.el7.x86_64                            5/75 
-DEBUG util.py:537:    Verifying  : perl-B-Lint-1.17-3.el7.noarch                               6/75 
-DEBUG util.py:537:    Verifying  : perl-Version-Requirements-0.101022-244.el7.noarch           7/75 
-DEBUG util.py:537:    Verifying  : perl-Pod-Parser-1.61-2.el7.noarch                           8/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Parse-CPAN-Meta-1.4404-5.el7.noarch                  9/75 
-DEBUG util.py:537:    Verifying  : perl-ExtUtils-Manifest-1.61-244.el7.noarch                 10/75 
-DEBUG util.py:537:    Verifying  : perl-DBD-SQLite-1.39-3.el7.x86_64                          11/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Module-CoreList-2.76.02-299.el7_9.noarch            12/75 
-DEBUG util.py:537:    Verifying  : perl-ExtUtils-Install-1.58-299.el7_9.noarch                13/75 
-DEBUG util.py:537:    Verifying  : perl-Locale-Maketext-1.23-3.el7.noarch                     14/75 
-DEBUG util.py:537:    Verifying  : 2:perl-Module-Build-0.40.05-2.el7.noarch                   15/75 
-DEBUG util.py:537:    Verifying  : perl-Compress-Raw-Bzip2-2.061-3.el7.x86_64                 16/75 
-DEBUG util.py:537:    Verifying  : perl-CPAN-Meta-YAML-0.008-14.el7.noarch                    17/75 
-DEBUG util.py:537:    Verifying  : perl-ExtUtils-MakeMaker-6.68-3.el7.noarch                  18/75 
-DEBUG util.py:537:    Verifying  : perl-CGI-3.63-4.el7.noarch                                 19/75 
-DEBUG util.py:537:    Verifying  : perl-Env-1.04-2.el7.noarch                                 20/75 
-DEBUG util.py:537:    Verifying  : perl-CPANPLUS-Dist-Build-0.70-3.el7.noarch                 21/75 
-DEBUG util.py:537:    Verifying  : perl-Test-Simple-0.98-243.el7.noarch                       22/75 
-DEBUG util.py:537:    Verifying  : perl-Net-Daemon-0.48-5.el7.noarch                          23/75 
-DEBUG util.py:537:    Verifying  : perl-Perl-OSType-1.003-3.el7.noarch                        24/75 
-DEBUG util.py:537:    Verifying  : perl-Module-Load-Conditional-0.54-3.el7.noarch             25/75 
-DEBUG util.py:537:    Verifying  : perl-ExtUtils-Embed-1.30-299.el7_9.noarch                  26/75 
-DEBUG util.py:537:    Verifying  : perl-Locale-Codes-3.26-2.el7.noarch                        27/75 
-DEBUG util.py:537:    Verifying  : perl-Test-Harness-3.28-3.el7.noarch                        28/75 
-DEBUG util.py:537:    Verifying  : perl-Pod-LaTeX-0.61-2.el7.noarch                           29/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Package-Constants-0.02-299.el7_9.noarch             30/75 
-DEBUG util.py:537:    Verifying  : systemtap-sdt-devel-4.0-13.el7.x86_64                      31/75 
-DEBUG util.py:537:    Verifying  : perl-Sys-Syslog-0.33-3.el7.x86_64                          32/75 
-DEBUG util.py:537:    Verifying  : perl-DBI-1.627-4.el7.x86_64                                33/75 
-DEBUG util.py:537:    Verifying  : perl-Time-Piece-1.20.1-299.el7_9.x86_64                    34/75 
-DEBUG util.py:537:    Verifying  : 1:perl-ExtUtils-CBuilder-0.28.2.6-299.el7_9.noarch         35/75 
-DEBUG util.py:537:    Verifying  : perl-Log-Message-Simple-0.10-2.el7.noarch                  36/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Locale-Maketext-Simple-0.21-299.el7_9.noarch        37/75 
-DEBUG util.py:537:    Verifying  : 4:perl-devel-5.16.3-299.el7_9.x86_64                       38/75 
-DEBUG util.py:537:    Verifying  : perl-Archive-Tar-1.92-3.el7.noarch                         39/75 
-DEBUG util.py:537:    Verifying  : 3:perl-version-0.99.07-6.el7.x86_64                        40/75 
-DEBUG util.py:537:    Verifying  : perl-Pod-Checker-1.60-2.el7.noarch                         41/75 
-DEBUG util.py:537:    Verifying  : perl-autodie-2.16-2.el7.noarch                             42/75 
-DEBUG util.py:537:    Verifying  : gdbm-devel-1.10-8.el7.x86_64                               43/75 
-DEBUG util.py:537:    Verifying  : perl-Term-UI-0.36-2.el7.noarch                             44/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Log-Message-0.08-3.el7.noarch                       45/75 
-DEBUG util.py:537:    Verifying  : perl-core-5.16.3-299.el7_9.x86_64                          46/75 
-DEBUG util.py:537:    Verifying  : 1:perl-IO-Zlib-1.10-299.el7_9.noarch                       47/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Compress-Raw-Zlib-2.061-4.el7.x86_64                48/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Archive-Extract-0.68-3.el7.noarch                   49/75 
-DEBUG util.py:537:    Verifying  : 1:perl-FCGI-0.74-8.el7.x86_64                              50/75 
-DEBUG util.py:537:    Verifying  : perl-DBIx-Simple-1.35-7.el7.noarch                         51/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Module-Loaded-0.08-299.el7_9.noarch                 52/75 
-DEBUG util.py:537:    Verifying  : perl-JSON-PP-2.27202-2.el7.noarch                          53/75 
-DEBUG util.py:537:    Verifying  : 1:perl-IPC-Cmd-0.80-4.el7.noarch                           54/75 
-DEBUG util.py:537:    Verifying  : perl-PlRPC-0.2020-14.el7.noarch                            55/75 
-DEBUG util.py:537:    Verifying  : pyparsing-1.5.6-9.el7.noarch                               56/75 
-DEBUG util.py:537:    Verifying  : perl-File-CheckTree-4.42-3.el7.noarch                      57/75 
-DEBUG util.py:537:    Verifying  : perl-CPAN-Meta-2.120921-5.el7.noarch                       58/75 
-DEBUG util.py:537:    Verifying  : perl-DB_File-1.830-6.el7.x86_64                            59/75 
-DEBUG util.py:537:    Verifying  : zlib-devel-1.2.7-21.el7_9.x86_64                           60/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Object-Accessor-0.42-299.el7_9.noarch               61/75 
-DEBUG util.py:537:    Verifying  : perl-CPAN-1.9800-299.el7_9.noarch                          62/75 
-DEBUG util.py:537:    Verifying  : perl-Text-Unidecode-0.04-20.el7.noarch                     63/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Module-Load-0.24-3.el7.noarch                       64/75 
-DEBUG util.py:537:    Verifying  : perl-File-Fetch-0.42-2.el7.noarch                          65/75 
-DEBUG util.py:537:    Verifying  : 1:perl-Digest-SHA-5.85-4.el7.x86_64                        66/75 
-DEBUG util.py:537:    Verifying  : perl-local-lib-1.008010-4.el7.noarch                       67/75 
-DEBUG util.py:537:    Verifying  : perl-CPAN-Meta-Requirements-2.122-7.el7.noarch             68/75 
-DEBUG util.py:537:    Verifying  : perl-Text-Soundex-3.04-4.el7.x86_64                        69/75 
-DEBUG util.py:537:    Verifying  : python-2.7.5-94.el7_9.x86_64                               70/75 
-DEBUG util.py:537:    Verifying  : 1:perl-ExtUtils-ParseXS-3.18-3.el7.noarch                  71/75 
-DEBUG util.py:537:    Verifying  : perl-Digest-1.17-245.el7.noarch                            72/75 
-DEBUG util.py:537:    Verifying  : perl-Module-Metadata-1.000018-2.el7.noarch                 73/75 
-DEBUG util.py:537:    Verifying  : perl-Digest-MD5-2.52-3.el7.x86_64                          74/75 
-DEBUG util.py:537:    Verifying  : perl-Data-Dumper-2.145-3.el7.x86_64                        75/75 
+DEBUG util.py:537:    Installing : perl-Data-Dumper-2.145-3.el7.x86_64                                                                                                                                      1/75 
+DEBUG util.py:537:    Installing : 3:perl-version-0.99.07-6.el7.x86_64                                                                                                                                      2/75 
+DEBUG util.py:537:    Installing : 1:perl-Module-Load-0.24-3.el7.noarch                                                                                                                                     3/75 
+DEBUG util.py:537:    Installing : perl-Test-Harness-3.28-3.el7.noarch                                                                                                                                      4/75 
+DEBUG util.py:537:    Installing : 1:perl-Module-CoreList-2.76.02-299.el7_9.noarch                                                                                                                          5/75 
+DEBUG util.py:537:    Installing : perl-Module-Metadata-1.000018-2.el7.noarch                                                                                                                               6/75 
+DEBUG util.py:537:    Installing : perl-Digest-1.17-245.el7.noarch                                                                                                                                          7/75 
+DEBUG util.py:537:    Installing : 1:perl-Package-Constants-0.02-299.el7_9.noarch                                                                                                                           8/75 
+DEBUG util.py:537:    Installing : perl-Perl-OSType-1.003-3.el7.noarch                                                                                                                                      9/75 
+DEBUG util.py:537:    Installing : perl-CPAN-Meta-YAML-0.008-14.el7.noarch                                                                                                                                 10/75 
+DEBUG util.py:537:    Installing : perl-ExtUtils-Manifest-1.61-244.el7.noarch                                                                                                                              11/75 
+DEBUG util.py:537:    Installing : perl-Pod-Parser-1.61-2.el7.noarch                                                                                                                                       12/75 
+DEBUG util.py:537:    Installing : 1:perl-Module-Pluggable-4.8-3.el7.noarch                                                                                                                                13/75 
+DEBUG util.py:537:    Installing : 1:perl-Digest-SHA-5.85-4.el7.x86_64                                                                                                                                     14/75 
+DEBUG util.py:537:    Installing : perl-CPAN-Meta-Requirements-2.122-7.el7.noarch                                                                                                                          15/75 
+DEBUG util.py:537:    Installing : perl-JSON-PP-2.27202-2.el7.noarch                                                                                                                                       16/75 
+DEBUG util.py:537:    Installing : 1:perl-Parse-CPAN-Meta-1.4404-5.el7.noarch                                                                                                                              17/75 
+DEBUG util.py:537:    Installing : perl-CPAN-Meta-2.120921-5.el7.noarch                                                                                                                                    18/75 
+DEBUG util.py:537:    Installing : python-2.7.5-94.el7_9.x86_64                                                                                                                                            19/75 
+DEBUG util.py:537:    Installing : 1:perl-Module-Loaded-0.08-299.el7_9.noarch                                                                                                                              20/75 
+DEBUG util.py:537:    Installing : 1:perl-Compress-Raw-Zlib-2.061-4.el7.x86_64                                                                                                                             21/75 
+DEBUG util.py:537:    Installing : perl-Compress-Raw-Bzip2-2.061-3.el7.x86_64                                                                                                                              22/75 
+DEBUG util.py:537:    Installing : perl-IO-Compress-2.061-2.el7.noarch                                                                                                                                     23/75 
+DEBUG util.py:537:    Installing : 1:perl-IO-Zlib-1.10-299.el7_9.noarch                                                                                                                                    24/75 
+DEBUG util.py:537:    Installing : perl-Locale-Maketext-1.23-3.el7.noarch                                                                                                                                  25/75 
+DEBUG util.py:537:    Installing : 1:perl-Locale-Maketext-Simple-0.21-299.el7_9.noarch                                                                                                                     26/75 
+DEBUG util.py:537:    Installing : 1:perl-Params-Check-0.38-2.el7.noarch                                                                                                                                   27/75 
+DEBUG util.py:537:    Installing : perl-Module-Load-Conditional-0.54-3.el7.noarch                                                                                                                          28/75 
+DEBUG util.py:537:    Installing : 1:perl-Log-Message-0.08-3.el7.noarch                                                                                                                                    29/75 
+DEBUG util.py:537:    Installing : 1:perl-Object-Accessor-0.42-299.el7_9.noarch                                                                                                                            30/75 
+DEBUG util.py:537:    Installing : perl-Log-Message-Simple-0.10-2.el7.noarch                                                                                                                               31/75 
+DEBUG util.py:537:    Installing : perl-Term-UI-0.36-2.el7.noarch                                                                                                                                          32/75 
+DEBUG util.py:537:    Installing : perl-Archive-Tar-1.92-3.el7.noarch                                                                                                                                      33/75 
+DEBUG util.py:537:    Installing : pyparsing-1.5.6-9.el7.noarch                                                                                                                                            34/75 
+DEBUG util.py:537:    Installing : systemtap-sdt-devel-4.0-13.el7.x86_64                                                                                                                                   35/75 
+DEBUG util.py:537:    Installing : perl-B-Lint-1.17-3.el7.noarch                                                                                                                                           36/75 
+DEBUG util.py:537:    Installing : perl-Pod-LaTeX-0.61-2.el7.noarch                                                                                                                                        37/75 
+DEBUG util.py:537:    Installing : perl-Pod-Checker-1.60-2.el7.noarch                                                                                                                                      38/75 
+DEBUG util.py:537:    Installing : perl-Digest-MD5-2.52-3.el7.x86_64                                                                                                                                       39/75 
+DEBUG util.py:537:    Installing : perl-Test-Simple-0.98-243.el7.noarch                                                                                                                                    40/75 
+DEBUG util.py:537:    Installing : perl-Version-Requirements-0.101022-244.el7.noarch                                                                                                                       41/75 
+DEBUG util.py:537:    Installing : perl-local-lib-1.008010-4.el7.noarch                                                                                                                                    42/75 
+DEBUG util.py:537:    Installing : perl-Text-Unidecode-0.04-20.el7.noarch                                                                                                                                  43/75 
+DEBUG util.py:537:    Installing : perl-Text-Soundex-3.04-4.el7.x86_64                                                                                                                                     44/75 
+DEBUG util.py:537:    Installing : perl-DB_File-1.830-6.el7.x86_64                                                                                                                                         45/75 
+DEBUG util.py:537:    Installing : perl-File-CheckTree-4.42-3.el7.noarch                                                                                                                                   46/75 
+DEBUG util.py:537:    Installing : 1:perl-FCGI-0.74-8.el7.x86_64                                                                                                                                           47/75 
+DEBUG util.py:537:    Installing : perl-CGI-3.63-4.el7.noarch                                                                                                                                              48/75 
+DEBUG util.py:537:    Installing : gdbm-devel-1.10-8.el7.x86_64                                                                                                                                            49/75 
+DEBUG util.py:537:    Installing : perl-autodie-2.16-2.el7.noarch                                                                                                                                          50/75 
+DEBUG util.py:537:    Installing : perl-Time-Piece-1.20.1-299.el7_9.x86_64                                                                                                                                 51/75 
+DEBUG util.py:537:    Installing : perl-Sys-Syslog-0.33-3.el7.x86_64                                                                                                                                       52/75 
+DEBUG util.py:537:    Installing : perl-Locale-Codes-3.26-2.el7.noarch                                                                                                                                     53/75 
+DEBUG util.py:537:    Installing : perl-Net-Daemon-0.48-5.el7.noarch                                                                                                                                       54/75 
+DEBUG util.py:537:    Installing : perl-PlRPC-0.2020-14.el7.noarch                                                                                                                                         55/75 
+DEBUG util.py:537:    Installing : perl-DBI-1.627-4.el7.x86_64                                                                                                                                             56/75 
+DEBUG util.py:537:    Installing : perl-DBD-SQLite-1.39-3.el7.x86_64                                                                                                                                       57/75 
+DEBUG util.py:537:    Installing : perl-DBIx-Simple-1.35-7.el7.noarch                                                                                                                                      58/75 
+DEBUG util.py:537:    Installing : perl-Env-1.04-2.el7.noarch                                                                                                                                              59/75 
+DEBUG util.py:537:    Installing : libdb-devel-5.3.21-25.el7.x86_64                                                                                                                                        60/75 
+DEBUG util.py:537:    Installing : perl-ExtUtils-MakeMaker-6.68-3.el7.noarch                                                                                                                               61/75 
+DEBUG util.py:537:    Installing : perl-ExtUtils-Install-1.58-299.el7_9.noarch                                                                                                                             62/75 
+DEBUG util.py:537:    Installing : 1:perl-ExtUtils-ParseXS-3.18-3.el7.noarch                                                                                                                               63/75 
+DEBUG util.py:537:    Installing : 4:perl-devel-5.16.3-299.el7_9.x86_64                                                                                                                                    64/75 
+DEBUG util.py:537:    Installing : 1:perl-IPC-Cmd-0.80-4.el7.noarch                                                                                                                                        65/75 
+DEBUG util.py:537:    Installing : 1:perl-ExtUtils-CBuilder-0.28.2.6-299.el7_9.noarch                                                                                                                      66/75 
+DEBUG util.py:537:    Installing : 2:perl-Module-Build-0.40.05-2.el7.noarch                                                                                                                                67/75 
+DEBUG util.py:537:    Installing : 1:perl-Archive-Extract-0.68-3.el7.noarch                                                                                                                                68/75 
+DEBUG util.py:537:    Installing : perl-File-Fetch-0.42-2.el7.noarch                                                                                                                                       69/75 
+DEBUG util.py:537:    Installing : perl-CPANPLUS-0.91.38-4.el7.noarch                                                                                                                                      70/75 
+DEBUG util.py:537:    Installing : perl-CPANPLUS-Dist-Build-0.70-3.el7.noarch                                                                                                                              71/75 
+DEBUG util.py:537:    Installing : perl-ExtUtils-Embed-1.30-299.el7_9.noarch                                                                                                                               72/75 
+DEBUG util.py:537:    Installing : perl-CPAN-1.9800-299.el7_9.noarch                                                                                                                                       73/75 
+DEBUG util.py:537:    Installing : perl-core-5.16.3-299.el7_9.x86_64                                                                                                                                       74/75 
+DEBUG util.py:537:    Installing : zlib-devel-1.2.7-21.el7_9.x86_64                                                                                                                                        75/75 
+DEBUG util.py:537:    Verifying  : perl-IO-Compress-2.061-2.el7.noarch                                                                                                                                      1/75 
+DEBUG util.py:537:    Verifying  : perl-CPANPLUS-0.91.38-4.el7.noarch                                                                                                                                       2/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Params-Check-0.38-2.el7.noarch                                                                                                                                    3/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Module-Pluggable-4.8-3.el7.noarch                                                                                                                                 4/75 
+DEBUG util.py:537:    Verifying  : libdb-devel-5.3.21-25.el7.x86_64                                                                                                                                         5/75 
+DEBUG util.py:537:    Verifying  : perl-B-Lint-1.17-3.el7.noarch                                                                                                                                            6/75 
+DEBUG util.py:537:    Verifying  : perl-Version-Requirements-0.101022-244.el7.noarch                                                                                                                        7/75 
+DEBUG util.py:537:    Verifying  : perl-Pod-Parser-1.61-2.el7.noarch                                                                                                                                        8/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Parse-CPAN-Meta-1.4404-5.el7.noarch                                                                                                                               9/75 
+DEBUG util.py:537:    Verifying  : perl-ExtUtils-Manifest-1.61-244.el7.noarch                                                                                                                              10/75 
+DEBUG util.py:537:    Verifying  : perl-DBD-SQLite-1.39-3.el7.x86_64                                                                                                                                       11/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Module-CoreList-2.76.02-299.el7_9.noarch                                                                                                                         12/75 
+DEBUG util.py:537:    Verifying  : perl-ExtUtils-Install-1.58-299.el7_9.noarch                                                                                                                             13/75 
+DEBUG util.py:537:    Verifying  : perl-Locale-Maketext-1.23-3.el7.noarch                                                                                                                                  14/75 
+DEBUG util.py:537:    Verifying  : 2:perl-Module-Build-0.40.05-2.el7.noarch                                                                                                                                15/75 
+DEBUG util.py:537:    Verifying  : perl-Compress-Raw-Bzip2-2.061-3.el7.x86_64                                                                                                                              16/75 
+DEBUG util.py:537:    Verifying  : perl-CPAN-Meta-YAML-0.008-14.el7.noarch                                                                                                                                 17/75 
+DEBUG util.py:537:    Verifying  : perl-ExtUtils-MakeMaker-6.68-3.el7.noarch                                                                                                                               18/75 
+DEBUG util.py:537:    Verifying  : perl-CGI-3.63-4.el7.noarch                                                                                                                                              19/75 
+DEBUG util.py:537:    Verifying  : perl-Env-1.04-2.el7.noarch                                                                                                                                              20/75 
+DEBUG util.py:537:    Verifying  : perl-CPANPLUS-Dist-Build-0.70-3.el7.noarch                                                                                                                              21/75 
+DEBUG util.py:537:    Verifying  : perl-Test-Simple-0.98-243.el7.noarch                                                                                                                                    22/75 
+DEBUG util.py:537:    Verifying  : perl-Net-Daemon-0.48-5.el7.noarch                                                                                                                                       23/75 
+DEBUG util.py:537:    Verifying  : perl-Perl-OSType-1.003-3.el7.noarch                                                                                                                                     24/75 
+DEBUG util.py:537:    Verifying  : perl-Module-Load-Conditional-0.54-3.el7.noarch                                                                                                                          25/75 
+DEBUG util.py:537:    Verifying  : perl-ExtUtils-Embed-1.30-299.el7_9.noarch                                                                                                                               26/75 
+DEBUG util.py:537:    Verifying  : perl-Locale-Codes-3.26-2.el7.noarch                                                                                                                                     27/75 
+DEBUG util.py:537:    Verifying  : perl-Test-Harness-3.28-3.el7.noarch                                                                                                                                     28/75 
+DEBUG util.py:537:    Verifying  : perl-Pod-LaTeX-0.61-2.el7.noarch                                                                                                                                        29/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Package-Constants-0.02-299.el7_9.noarch                                                                                                                          30/75 
+DEBUG util.py:537:    Verifying  : systemtap-sdt-devel-4.0-13.el7.x86_64                                                                                                                                   31/75 
+DEBUG util.py:537:    Verifying  : perl-Sys-Syslog-0.33-3.el7.x86_64                                                                                                                                       32/75 
+DEBUG util.py:537:    Verifying  : perl-DBI-1.627-4.el7.x86_64                                                                                                                                             33/75 
+DEBUG util.py:537:    Verifying  : perl-Time-Piece-1.20.1-299.el7_9.x86_64                                                                                                                                 34/75 
+DEBUG util.py:537:    Verifying  : 1:perl-ExtUtils-CBuilder-0.28.2.6-299.el7_9.noarch                                                                                                                      35/75 
+DEBUG util.py:537:    Verifying  : perl-Log-Message-Simple-0.10-2.el7.noarch                                                                                                                               36/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Locale-Maketext-Simple-0.21-299.el7_9.noarch                                                                                                                     37/75 
+DEBUG util.py:537:    Verifying  : 4:perl-devel-5.16.3-299.el7_9.x86_64                                                                                                                                    38/75 
+DEBUG util.py:537:    Verifying  : perl-Archive-Tar-1.92-3.el7.noarch                                                                                                                                      39/75 
+DEBUG util.py:537:    Verifying  : 3:perl-version-0.99.07-6.el7.x86_64                                                                                                                                     40/75 
+DEBUG util.py:537:    Verifying  : perl-Pod-Checker-1.60-2.el7.noarch                                                                                                                                      41/75 
+DEBUG util.py:537:    Verifying  : perl-autodie-2.16-2.el7.noarch                                                                                                                                          42/75 
+DEBUG util.py:537:    Verifying  : gdbm-devel-1.10-8.el7.x86_64                                                                                                                                            43/75 
+DEBUG util.py:537:    Verifying  : perl-Term-UI-0.36-2.el7.noarch                                                                                                                                          44/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Log-Message-0.08-3.el7.noarch                                                                                                                                    45/75 
+DEBUG util.py:537:    Verifying  : perl-core-5.16.3-299.el7_9.x86_64                                                                                                                                       46/75 
+DEBUG util.py:537:    Verifying  : 1:perl-IO-Zlib-1.10-299.el7_9.noarch                                                                                                                                    47/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Compress-Raw-Zlib-2.061-4.el7.x86_64                                                                                                                             48/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Archive-Extract-0.68-3.el7.noarch                                                                                                                                49/75 
+DEBUG util.py:537:    Verifying  : 1:perl-FCGI-0.74-8.el7.x86_64                                                                                                                                           50/75 
+DEBUG util.py:537:    Verifying  : perl-DBIx-Simple-1.35-7.el7.noarch                                                                                                                                      51/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Module-Loaded-0.08-299.el7_9.noarch                                                                                                                              52/75 
+DEBUG util.py:537:    Verifying  : perl-JSON-PP-2.27202-2.el7.noarch                                                                                                                                       53/75 
+DEBUG util.py:537:    Verifying  : 1:perl-IPC-Cmd-0.80-4.el7.noarch                                                                                                                                        54/75 
+DEBUG util.py:537:    Verifying  : perl-PlRPC-0.2020-14.el7.noarch                                                                                                                                         55/75 
+DEBUG util.py:537:    Verifying  : pyparsing-1.5.6-9.el7.noarch                                                                                                                                            56/75 
+DEBUG util.py:537:    Verifying  : perl-File-CheckTree-4.42-3.el7.noarch                                                                                                                                   57/75 
+DEBUG util.py:537:    Verifying  : perl-CPAN-Meta-2.120921-5.el7.noarch                                                                                                                                    58/75 
+DEBUG util.py:537:    Verifying  : perl-DB_File-1.830-6.el7.x86_64                                                                                                                                         59/75 
+DEBUG util.py:537:    Verifying  : zlib-devel-1.2.7-21.el7_9.x86_64                                                                                                                                        60/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Object-Accessor-0.42-299.el7_9.noarch                                                                                                                            61/75 
+DEBUG util.py:537:    Verifying  : perl-CPAN-1.9800-299.el7_9.noarch                                                                                                                                       62/75 
+DEBUG util.py:537:    Verifying  : perl-Text-Unidecode-0.04-20.el7.noarch                                                                                                                                  63/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Module-Load-0.24-3.el7.noarch                                                                                                                                    64/75 
+DEBUG util.py:537:    Verifying  : perl-File-Fetch-0.42-2.el7.noarch                                                                                                                                       65/75 
+DEBUG util.py:537:    Verifying  : 1:perl-Digest-SHA-5.85-4.el7.x86_64                                                                                                                                     66/75 
+DEBUG util.py:537:    Verifying  : perl-local-lib-1.008010-4.el7.noarch                                                                                                                                    67/75 
+DEBUG util.py:537:    Verifying  : perl-CPAN-Meta-Requirements-2.122-7.el7.noarch                                                                                                                          68/75 
+DEBUG util.py:537:    Verifying  : perl-Text-Soundex-3.04-4.el7.x86_64                                                                                                                                     69/75 
+DEBUG util.py:537:    Verifying  : python-2.7.5-94.el7_9.x86_64                                                                                                                                            70/75 
+DEBUG util.py:537:    Verifying  : 1:perl-ExtUtils-ParseXS-3.18-3.el7.noarch                                                                                                                               71/75 
+DEBUG util.py:537:    Verifying  : perl-Digest-1.17-245.el7.noarch                                                                                                                                         72/75 
+DEBUG util.py:537:    Verifying  : perl-Module-Metadata-1.000018-2.el7.noarch                                                                                                                              73/75 
+DEBUG util.py:537:    Verifying  : perl-Digest-MD5-2.52-3.el7.x86_64                                                                                                                                       74/75 
+DEBUG util.py:537:    Verifying  : perl-Data-Dumper-2.145-3.el7.x86_64                                                                                                                                     75/75 
 DEBUG util.py:537:  Installed:
-DEBUG util.py:537:    perl-core.x86_64 0:5.16.3-299.el7_9     zlib-devel.x86_64 0:1.2.7-21.el7_9    
+DEBUG util.py:537:    perl-core.x86_64 0:5.16.3-299.el7_9                                                           zlib-devel.x86_64 0:1.2.7-21.el7_9                                                          
 DEBUG util.py:537:  Dependency Installed:
-DEBUG util.py:537:    gdbm-devel.x86_64 0:1.10-8.el7                                                
-DEBUG util.py:537:    libdb-devel.x86_64 0:5.3.21-25.el7                                            
-DEBUG util.py:537:    perl-Archive-Extract.noarch 1:0.68-3.el7                                      
-DEBUG util.py:537:    perl-Archive-Tar.noarch 0:1.92-3.el7                                          
-DEBUG util.py:537:    perl-B-Lint.noarch 0:1.17-3.el7                                               
-DEBUG util.py:537:    perl-CGI.noarch 0:3.63-4.el7                                                  
-DEBUG util.py:537:    perl-CPAN.noarch 0:1.9800-299.el7_9                                           
-DEBUG util.py:537:    perl-CPAN-Meta.noarch 0:2.120921-5.el7                                        
-DEBUG util.py:537:    perl-CPAN-Meta-Requirements.noarch 0:2.122-7.el7                              
-DEBUG util.py:537:    perl-CPAN-Meta-YAML.noarch 0:0.008-14.el7                                     
-DEBUG util.py:537:    perl-CPANPLUS.noarch 0:0.91.38-4.el7                                          
-DEBUG util.py:537:    perl-CPANPLUS-Dist-Build.noarch 0:0.70-3.el7                                  
-DEBUG util.py:537:    perl-Compress-Raw-Bzip2.x86_64 0:2.061-3.el7                                  
-DEBUG util.py:537:    perl-Compress-Raw-Zlib.x86_64 1:2.061-4.el7                                   
-DEBUG util.py:537:    perl-DBD-SQLite.x86_64 0:1.39-3.el7                                           
-DEBUG util.py:537:    perl-DBI.x86_64 0:1.627-4.el7                                                 
-DEBUG util.py:537:    perl-DBIx-Simple.noarch 0:1.35-7.el7                                          
-DEBUG util.py:537:    perl-DB_File.x86_64 0:1.830-6.el7                                             
-DEBUG util.py:537:    perl-Data-Dumper.x86_64 0:2.145-3.el7                                         
-DEBUG util.py:537:    perl-Digest.noarch 0:1.17-245.el7                                             
-DEBUG util.py:537:    perl-Digest-MD5.x86_64 0:2.52-3.el7                                           
-DEBUG util.py:537:    perl-Digest-SHA.x86_64 1:5.85-4.el7                                           
-DEBUG util.py:537:    perl-Env.noarch 0:1.04-2.el7                                                  
-DEBUG util.py:537:    perl-ExtUtils-CBuilder.noarch 1:0.28.2.6-299.el7_9                            
-DEBUG util.py:537:    perl-ExtUtils-Embed.noarch 0:1.30-299.el7_9                                   
-DEBUG util.py:537:    perl-ExtUtils-Install.noarch 0:1.58-299.el7_9                                 
-DEBUG util.py:537:    perl-ExtUtils-MakeMaker.noarch 0:6.68-3.el7                                   
-DEBUG util.py:537:    perl-ExtUtils-Manifest.noarch 0:1.61-244.el7                                  
-DEBUG util.py:537:    perl-ExtUtils-ParseXS.noarch 1:3.18-3.el7                                     
-DEBUG util.py:537:    perl-FCGI.x86_64 1:0.74-8.el7                                                 
-DEBUG util.py:537:    perl-File-CheckTree.noarch 0:4.42-3.el7                                       
-DEBUG util.py:537:    perl-File-Fetch.noarch 0:0.42-2.el7                                           
-DEBUG util.py:537:    perl-IO-Compress.noarch 0:2.061-2.el7                                         
-DEBUG util.py:537:    perl-IO-Zlib.noarch 1:1.10-299.el7_9                                          
-DEBUG util.py:537:    perl-IPC-Cmd.noarch 1:0.80-4.el7                                              
-DEBUG util.py:537:    perl-JSON-PP.noarch 0:2.27202-2.el7                                           
-DEBUG util.py:537:    perl-Locale-Codes.noarch 0:3.26-2.el7                                         
-DEBUG util.py:537:    perl-Locale-Maketext.noarch 0:1.23-3.el7                                      
-DEBUG util.py:537:    perl-Locale-Maketext-Simple.noarch 1:0.21-299.el7_9                           
-DEBUG util.py:537:    perl-Log-Message.noarch 1:0.08-3.el7                                          
-DEBUG util.py:537:    perl-Log-Message-Simple.noarch 0:0.10-2.el7                                   
-DEBUG util.py:537:    perl-Module-Build.noarch 2:0.40.05-2.el7                                      
-DEBUG util.py:537:    perl-Module-CoreList.noarch 1:2.76.02-299.el7_9                               
-DEBUG util.py:537:    perl-Module-Load.noarch 1:0.24-3.el7                                          
-DEBUG util.py:537:    perl-Module-Load-Conditional.noarch 0:0.54-3.el7                              
-DEBUG util.py:537:    perl-Module-Loaded.noarch 1:0.08-299.el7_9                                    
-DEBUG util.py:537:    perl-Module-Metadata.noarch 0:1.000018-2.el7                                  
-DEBUG util.py:537:    perl-Module-Pluggable.noarch 1:4.8-3.el7                                      
-DEBUG util.py:537:    perl-Net-Daemon.noarch 0:0.48-5.el7                                           
-DEBUG util.py:537:    perl-Object-Accessor.noarch 1:0.42-299.el7_9                                  
-DEBUG util.py:537:    perl-Package-Constants.noarch 1:0.02-299.el7_9                                
-DEBUG util.py:537:    perl-Params-Check.noarch 1:0.38-2.el7                                         
-DEBUG util.py:537:    perl-Parse-CPAN-Meta.noarch 1:1.4404-5.el7                                    
-DEBUG util.py:537:    perl-Perl-OSType.noarch 0:1.003-3.el7                                         
-DEBUG util.py:537:    perl-PlRPC.noarch 0:0.2020-14.el7                                             
-DEBUG util.py:537:    perl-Pod-Checker.noarch 0:1.60-2.el7                                          
-DEBUG util.py:537:    perl-Pod-LaTeX.noarch 0:0.61-2.el7                                            
-DEBUG util.py:537:    perl-Pod-Parser.noarch 0:1.61-2.el7                                           
-DEBUG util.py:537:    perl-Sys-Syslog.x86_64 0:0.33-3.el7                                           
-DEBUG util.py:537:    perl-Term-UI.noarch 0:0.36-2.el7                                              
-DEBUG util.py:537:    perl-Test-Harness.noarch 0:3.28-3.el7                                         
-DEBUG util.py:537:    perl-Test-Simple.noarch 0:0.98-243.el7                                        
-DEBUG util.py:537:    perl-Text-Soundex.x86_64 0:3.04-4.el7                                         
-DEBUG util.py:537:    perl-Text-Unidecode.noarch 0:0.04-20.el7                                      
-DEBUG util.py:537:    perl-Time-Piece.x86_64 0:1.20.1-299.el7_9                                     
-DEBUG util.py:537:    perl-Version-Requirements.noarch 0:0.101022-244.el7                           
-DEBUG util.py:537:    perl-autodie.noarch 0:2.16-2.el7                                              
-DEBUG util.py:537:    perl-devel.x86_64 4:5.16.3-299.el7_9                                          
-DEBUG util.py:537:    perl-local-lib.noarch 0:1.008010-4.el7                                        
-DEBUG util.py:537:    perl-version.x86_64 3:0.99.07-6.el7                                           
-DEBUG util.py:537:    pyparsing.noarch 0:1.5.6-9.el7                                                
-DEBUG util.py:537:    python.x86_64 0:2.7.5-94.el7_9                                                
-DEBUG util.py:537:    systemtap-sdt-devel.x86_64 0:4.0-13.el7                                       
+DEBUG util.py:537:    gdbm-devel.x86_64 0:1.10-8.el7                                libdb-devel.x86_64 0:5.3.21-25.el7                          perl-Archive-Extract.noarch 1:0.68-3.el7                         
+DEBUG util.py:537:    perl-Archive-Tar.noarch 0:1.92-3.el7                          perl-B-Lint.noarch 0:1.17-3.el7                             perl-CGI.noarch 0:3.63-4.el7                                     
+DEBUG util.py:537:    perl-CPAN.noarch 0:1.9800-299.el7_9                           perl-CPAN-Meta.noarch 0:2.120921-5.el7                      perl-CPAN-Meta-Requirements.noarch 0:2.122-7.el7                 
+DEBUG util.py:537:    perl-CPAN-Meta-YAML.noarch 0:0.008-14.el7                     perl-CPANPLUS.noarch 0:0.91.38-4.el7                        perl-CPANPLUS-Dist-Build.noarch 0:0.70-3.el7                     
+DEBUG util.py:537:    perl-Compress-Raw-Bzip2.x86_64 0:2.061-3.el7                  perl-Compress-Raw-Zlib.x86_64 1:2.061-4.el7                 perl-DBD-SQLite.x86_64 0:1.39-3.el7                              
+DEBUG util.py:537:    perl-DBI.x86_64 0:1.627-4.el7                                 perl-DBIx-Simple.noarch 0:1.35-7.el7                        perl-DB_File.x86_64 0:1.830-6.el7                                
+DEBUG util.py:537:    perl-Data-Dumper.x86_64 0:2.145-3.el7                         perl-Digest.noarch 0:1.17-245.el7                           perl-Digest-MD5.x86_64 0:2.52-3.el7                              
+DEBUG util.py:537:    perl-Digest-SHA.x86_64 1:5.85-4.el7                           perl-Env.noarch 0:1.04-2.el7                                perl-ExtUtils-CBuilder.noarch 1:0.28.2.6-299.el7_9               
+DEBUG util.py:537:    perl-ExtUtils-Embed.noarch 0:1.30-299.el7_9                   perl-ExtUtils-Install.noarch 0:1.58-299.el7_9               perl-ExtUtils-MakeMaker.noarch 0:6.68-3.el7                      
+DEBUG util.py:537:    perl-ExtUtils-Manifest.noarch 0:1.61-244.el7                  perl-ExtUtils-ParseXS.noarch 1:3.18-3.el7                   perl-FCGI.x86_64 1:0.74-8.el7                                    
+DEBUG util.py:537:    perl-File-CheckTree.noarch 0:4.42-3.el7                       perl-File-Fetch.noarch 0:0.42-2.el7                         perl-IO-Compress.noarch 0:2.061-2.el7                            
+DEBUG util.py:537:    perl-IO-Zlib.noarch 1:1.10-299.el7_9                          perl-IPC-Cmd.noarch 1:0.80-4.el7                            perl-JSON-PP.noarch 0:2.27202-2.el7                              
+DEBUG util.py:537:    perl-Locale-Codes.noarch 0:3.26-2.el7                         perl-Locale-Maketext.noarch 0:1.23-3.el7                    perl-Locale-Maketext-Simple.noarch 1:0.21-299.el7_9              
+DEBUG util.py:537:    perl-Log-Message.noarch 1:0.08-3.el7                          perl-Log-Message-Simple.noarch 0:0.10-2.el7                 perl-Module-Build.noarch 2:0.40.05-2.el7                         
+DEBUG util.py:537:    perl-Module-CoreList.noarch 1:2.76.02-299.el7_9               perl-Module-Load.noarch 1:0.24-3.el7                        perl-Module-Load-Conditional.noarch 0:0.54-3.el7                 
+DEBUG util.py:537:    perl-Module-Loaded.noarch 1:0.08-299.el7_9                    perl-Module-Metadata.noarch 0:1.000018-2.el7                perl-Module-Pluggable.noarch 1:4.8-3.el7                         
+DEBUG util.py:537:    perl-Net-Daemon.noarch 0:0.48-5.el7                           perl-Object-Accessor.noarch 1:0.42-299.el7_9                perl-Package-Constants.noarch 1:0.02-299.el7_9                   
+DEBUG util.py:537:    perl-Params-Check.noarch 1:0.38-2.el7                         perl-Parse-CPAN-Meta.noarch 1:1.4404-5.el7                  perl-Perl-OSType.noarch 0:1.003-3.el7                            
+DEBUG util.py:537:    perl-PlRPC.noarch 0:0.2020-14.el7                             perl-Pod-Checker.noarch 0:1.60-2.el7                        perl-Pod-LaTeX.noarch 0:0.61-2.el7                               
+DEBUG util.py:537:    perl-Pod-Parser.noarch 0:1.61-2.el7                           perl-Sys-Syslog.x86_64 0:0.33-3.el7                         perl-Term-UI.noarch 0:0.36-2.el7                                 
+DEBUG util.py:537:    perl-Test-Harness.noarch 0:3.28-3.el7                         perl-Test-Simple.noarch 0:0.98-243.el7                      perl-Text-Soundex.x86_64 0:3.04-4.el7                            
+DEBUG util.py:537:    perl-Text-Unidecode.noarch 0:0.04-20.el7                      perl-Time-Piece.x86_64 0:1.20.1-299.el7_9                   perl-Version-Requirements.noarch 0:0.101022-244.el7              
+DEBUG util.py:537:    perl-autodie.noarch 0:2.16-2.el7                              perl-devel.x86_64 4:5.16.3-299.el7_9                        perl-local-lib.noarch 0:1.008010-4.el7                           
+DEBUG util.py:537:    perl-version.x86_64 3:0.99.07-6.el7                           pyparsing.noarch 0:1.5.6-9.el7                              python.x86_64 0:2.7.5-94.el7_9                                   
+DEBUG util.py:537:    systemtap-sdt-devel.x86_64 0:4.0-13.el7                      
 DEBUG util.py:537:  Complete!
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:200:  kill orphans in chroot /var/lib/mock/centos+epel-7-x86_64/root
@@ -1650,7 +1602,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'd7e8cf00ec4143b5a23b8e0f428daceb', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '076ea2f293b24454ad5b358a9f0ddf6d', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-352c64e5-52ae6884
 DEBUG util.py:537:  centos-release-7-9.2009.2.el7.centos.x86_64
 DEBUG util.py:537:  filesystem-3.2-25.el7.x86_64
@@ -1928,7 +1880,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'c5b86116dc8c4b9e97f81bcb68fc761e', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '8b71b2e0aadd4b179a19deb87803a0dd', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-352c64e5-52ae6884
 DEBUG util.py:537:  centos-release-7-9.2009.2.el7.centos.x86_64
 DEBUG util.py:537:  filesystem-3.2-25.el7.x86_64
@@ -2225,7 +2177,7 @@ DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-t', 'devpts', '-o', 'gid=5,mode=0620,ptmxmode=0666,newinstance', 'devpts', '/var/lib/mock/centos+epel-7-x86_64/root/dev/pts'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
-DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'bind', '/tmp/mock-selinux-plugin.nrk_dn97', '/var/lib/mock/centos+epel-7-x86_64/root/proc/filesystems'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
+DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'bind', '/tmp/mock-selinux-plugin.239ugp35', '/var/lib/mock/centos+epel-7-x86_64/root/proc/filesystems'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64/root/sys/fs/selinux
 DEBUG util.py:717:  child environment: None
@@ -2243,19 +2195,19 @@ DEBUG util.py:717:  child environment: None
 DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,private,rbind', '--target', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/sh', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'LANG': 'C.UTF-8'} and shell False
 DEBUG util.py:688:  Child return code was: 0
 DEBUG file_util.py:17:  ensuring that dir exists: /var/lib/mock/centos+epel-7-x86_64/root/installation-homedir
-DEBUG package_manager.py:296:  ['/usr/bin/yum-builddep', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '--releasever', '7', '/var/lib/mock/centos+epel-7-x86_64/root//builddir/build/SRPMS/openssl35-3.5.9-1.el7.src.rpm']
+DEBUG package_manager.py:296:  ['/usr/bin/yum-builddep', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '--releasever', '7', '/var/lib/mock/centos+epel-7-x86_64/root//builddir/build/SRPMS/openssl35-3.5.10-1.el7.src.rpm']
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '5688089c07a74f6ba2f7c6b7e0e76eb4', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/yum-builddep', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '--releasever', '7', '/var/lib/mock/centos+epel-7-x86_64/root//builddir/build/SRPMS/openssl35-3.5.9-1.el7.src.rpm', '--setopt=tsflags=nocontexts'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '3c7550a072ea4c05adbf1dcd7c4255a4', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '--setenv=LC_MESSAGES=C.UTF-8', '/usr/bin/yum-builddep', '--installroot', '/var/lib/mock/centos+epel-7-x86_64/root/', '--releasever', '7', '/var/lib/mock/centos+epel-7-x86_64/root//builddir/build/SRPMS/openssl35-3.5.10-1.el7.src.rpm', '--setopt=tsflags=nocontexts'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/var/lib/mock/centos+epel-7-x86_64/root/installation-homedir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'LC_MESSAGES': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:535:  Failed to set locale, defaulting to C
-DEBUG util.py:537:  base                                                     | 3.6 kB     00:00     
-DEBUG util.py:537:  centos-sclo-rh                                           | 3.0 kB     00:00     
-DEBUG util.py:537:  centos-sclo-sclo                                         | 3.0 kB     00:00     
-DEBUG util.py:537:  epel                                                     | 4.3 kB     00:00     
-DEBUG util.py:537:  extras                                                   | 2.9 kB     00:00     
-DEBUG util.py:537:  mock-localrepo                                           | 3.0 kB     00:00     
-DEBUG util.py:537:  updates                                                  | 2.9 kB     00:00     
-DEBUG util.py:537:  Getting requirements for openssl35-3.5.9-1.el7.src
+DEBUG util.py:537:  base                                                                                                                                                                  | 3.6 kB  00:00:00     
+DEBUG util.py:537:  centos-sclo-rh                                                                                                                                                        | 3.0 kB  00:00:00     
+DEBUG util.py:537:  centos-sclo-sclo                                                                                                                                                      | 3.0 kB  00:00:00     
+DEBUG util.py:537:  epel                                                                                                                                                                  | 4.3 kB  00:00:00     
+DEBUG util.py:537:  extras                                                                                                                                                                | 2.9 kB  00:00:00     
+DEBUG util.py:537:  mock-localrepo                                                                                                                                                        | 3.0 kB  00:00:00     
+DEBUG util.py:537:  updates                                                                                                                                                               | 2.9 kB  00:00:00     
+DEBUG util.py:537:  Getting requirements for openssl35-3.5.10-1.el7.src
 DEBUG util.py:537:   --> Already installed : gcc-4.8.5-44.el7.x86_64
 DEBUG util.py:537:   --> Already installed : 1:make-3.82-24.el7.x86_64
 DEBUG util.py:537:   --> Already installed : perl-core-5.16.3-299.el7_9.x86_64
@@ -2307,7 +2259,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '5e69d7a593394dadbe3107b13dc62252', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'b34e72330c2543aa87b2a93a1b1bdbad', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/rpm', '-qa', '--root', '/var/lib/mock/centos+epel-7-x86_64/root'] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-352c64e5-52ae6884
 DEBUG util.py:537:  centos-release-7-9.2009.2.el7.centos.x86_64
 DEBUG util.py:537:  filesystem-3.2-25.el7.x86_64
@@ -2585,7 +2537,7 @@ DEBUG util.py:636:  Executing command: ['/bin/mount', '-n', '-o', 'remount,priva
 DEBUG util.py:688:  Child return code was: 0
 DEBUG util.py:717:  child environment: None
 DEBUG util.py:631:  Using nspawn with args ['--capability=cap_ipc_lock', '--resolv-conf=off']
-DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', 'c1e915775b2440c285c2b1c9808ecba3', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/sh', '-c', "rpm -qa --root '/var/lib/mock/centos+epel-7-x86_64/root' --qf '%{nevra} %{buildtime} %{size} installed\\n'"] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
+DEBUG util.py:636:  Executing command: ['/usr/bin/systemd-nspawn', '-q', '-M', '1e66e99a27db44f1b7d08bbf6af8b32d', '-D', '/var/lib/mock/centos+epel-7-x86_64-bootstrap/root', '-a', '--capability=cap_ipc_lock', '--resolv-conf=off', '--setenv=TERM=vt100', '--setenv=SHELL=/bin/bash', '--setenv=HOME=/builddir', '--setenv=HOSTNAME=mock', '--setenv=PATH=/usr/bin:/bin:/usr/sbin:/sbin', '--setenv=PROMPT_COMMAND=printf "\\033]0;<mock-chroot>\\007"', '--setenv=PS1=<mock-chroot> \\s-\\v\\$ ', '--setenv=LANG=C.UTF-8', '/bin/sh', '-c', "rpm -qa --root '/var/lib/mock/centos+epel-7-x86_64/root' --qf '%{nevra} %{buildtime} %{size} installed\\n'"] with env {'TERM': 'vt100', 'SHELL': '/bin/bash', 'HOME': '/builddir', 'HOSTNAME': 'mock', 'PATH': '/usr/bin:/bin:/usr/sbin:/sbin', 'PROMPT_COMMAND': 'printf "\\033]0;<mock-chroot>\\007"', 'PS1': '<mock-chroot> \\s-\\v\\$ ', 'LANG': 'C.UTF-8', 'SYSTEMD_NSPAWN_TMPFS_TMP': '0', 'SYSTEMD_SECCOMP': '0'} and shell False
 DEBUG util.py:537:  gpg-pubkey-352c64e5-52ae6884 1387161732 0 installed
 DEBUG util.py:537:  centos-release-7-9.2009.2.el7.centos.x86_64 1716302882 45726 installed
 DEBUG util.py:537:  filesystem-3.2-25.el7.x86_64 1523422829 0 installed

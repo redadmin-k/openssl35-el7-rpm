@@ -5,9 +5,9 @@
 %global __requires_exclude ^lib(ssl|crypto)\\.so\\.3.*$
 
 Name:           openssl35
-Version:        3.5.9
+Version:        3.5.10
 Release:        1%{?dist}
-Summary:        Private OpenSSL 3.5.9 LTS build for applications
+Summary:        Private OpenSSL 3.5.10 LTS build for applications
 
 License:        Apache-2.0
 URL:            https://www.openssl.org/
@@ -22,9 +22,9 @@ Provides:       openssl35-libs = %{version}-%{release}
 Provides:       openssl35-devel = %{version}-%{release}
 
 %description
-Private OpenSSL 3.5.9 LTS build for applications.
+Private OpenSSL 3.5.10 LTS build for applications.
 
-This package installs OpenSSL 3.5.9 under %{openssl35_prefix}.
+This package installs OpenSSL 3.5.10 under %{openssl35_prefix}.
 It is designed to coexist with the system OpenSSL libraries provided
 by CentOS 7 and does not replace the system OpenSSL installation.
 
